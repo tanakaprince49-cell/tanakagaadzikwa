@@ -16,10 +16,10 @@ export const SITE = {
   name: 'Tanaka Gaadzikwa',
   legalName: 'Tanaka Prince Gaadzikwa',
   siteName: 'Tanaka Gaadzikwa Official Website',
-  title: 'Tanaka Gaadzikwa | Young Entrepreneur, Startup Cupid & Minister of AI',
+  title: 'Tanaka Gaadzikwa | Technology Entrepreneur & Founder of LINKUP',
   shortTitle: 'Tanaka Gaadzikwa',
   description:
-    'Tanaka Gaadzikwa is a Zimbabwean technology entrepreneur, AI product builder, software developer and founder & CEO of LINKUP, based in Harare, Zimbabwe. Known as the "Startup Cupid" and "The Minister of AI".',
+    'Tanaka Gaadzikwa is a Zimbabwean technology entrepreneur, AI product builder, software developer, Scout at LvlUp Ventures & CEO of LINKUP and Linky AI in Harare.',
   logo: 'https://www.tanakagaadzikwa.com/favicon-512x512.png',
   logoWidth: 512,
   logoHeight: 512,
@@ -46,6 +46,7 @@ export const IDS = {
   linkup: `${SITE.origin}/#linkup`,
   linkyAi: `${SITE.origin}/#linky-ai`,
   lvlup: `${SITE.origin}/#lvlup-ventures`,
+  prompthall: `${SITE.origin}/#prompthall-2026`,
   faq: `${SITE.origin}/#faq`,
   image: `${SITE.origin}/#primaryimage`,
 };
@@ -109,31 +110,48 @@ export const PERSON = {
   givenName: 'Tanaka',
   additionalName: 'Prince',
   familyName: 'Gaadzikwa',
+  gender: 'Male',
   alternateName: [
     'Tanaka Prince Gaadzikwa',
     'Prince Gaadzikwa',
     'Startup Cupid',
     'The Minister of AI',
+    'Minister of AI',
     'Tanaka Gahadzikwa',
     'Gahadzikwa',
   ],
   disambiguatingDescription:
-    'Tanaka Gaadzikwa (full name Tanaka Prince Gaadzikwa, family surname Gaadzikwa, often phonetically searched as Tanaka Gahadzikwa) is a 16-year-old Zimbabwean technology entrepreneur, AI product builder, software developer, founder and CEO of LINKUP, founder of Linky AI, and Scout at LvlUp Ventures based in Harare, Zimbabwe. Known as Startup Cupid and The Minister of AI.',
+    'Tanaka Gaadzikwa (full name Tanaka Prince Gaadzikwa; often phonetically searched as Tanaka Gahadzikwa) is a 16-year-old Zimbabwean technology entrepreneur, AI product builder, software developer, Founder & CEO of LINKUP, Founder of Linky AI, and Scout at LvlUp Ventures, based in Harare, Zimbabwe and currently pursuing secondary education in Zimbabwe. Known as Startup Cupid and The Minister of AI.',
   url: `${SITE.origin}/`,
   mainEntityOfPage: `${SITE.origin}/`,
   jobTitle:
-    'Founder & CEO of LINKUP, AI Product Builder, Software Developer, Technology Entrepreneur, Scout at LvlUp Ventures',
+    'Founder & CEO of LINKUP, AI Product Builder, Software Developer, Technology Entrepreneur, Scout at LvlUp Ventures, Founder of Linky AI',
   hasOccupation: [
     {
       '@type': 'Occupation',
-      name: 'Technology Entrepreneur & Founder & CEO of LINKUP',
+      name: 'Founder & CEO of LINKUP',
       occupationLocation: { '@type': 'City', name: 'Harare' },
       skills:
         'Artificial Intelligence, AI Agents, AI Automation, Software Development, Startup Building, Product Development, AI-Powered Networking, Entrepreneurship, Technology Innovation, Community Building',
     },
     {
       '@type': 'Occupation',
-      name: 'AI Product Builder & Software Developer',
+      name: 'Founder of Linky AI',
+      occupationLocation: { '@type': 'City', name: 'Harare' },
+    },
+    {
+      '@type': 'Occupation',
+      name: 'AI Product Builder',
+      occupationLocation: { '@type': 'City', name: 'Harare' },
+    },
+    {
+      '@type': 'Occupation',
+      name: 'Software Developer',
+      occupationLocation: { '@type': 'City', name: 'Harare' },
+    },
+    {
+      '@type': 'Occupation',
+      name: 'Technology Entrepreneur',
       occupationLocation: { '@type': 'City', name: 'Harare' },
     },
     {
@@ -143,7 +161,7 @@ export const PERSON = {
   ],
   birthDate: '2010-11-20',
   description:
-    'Tanaka Gaadzikwa is a Zimbabwean technology entrepreneur, AI product builder, software developer, and founder & CEO of LINKUP, based in Harare, Zimbabwe. Known as "Startup Cupid" and "The Minister of AI", he is best known for founding LINKUP and developing Linky AI to connect founders and builders worldwide.',
+    'Tanaka Gaadzikwa is a Zimbabwean technology entrepreneur, software developer, AI product builder, Scout at LvlUp Ventures, and Founder & CEO of LINKUP and Linky AI, based in Harare, Zimbabwe. Known as Startup Cupid and The Minister of AI, he is best known for founding LINKUP, developing Linky AI, advocating for overlooked emerging-market founders, building a community of 77+ active founders and ~2,500 LinkedIn followers, and speaking at PromptHall November 2026.',
   // 18 on-domain press photos first, then the original remote portraits. A full
   // image list on the Person node is one of the strongest signals Google uses to
   // attach faces to a name in image search and the knowledge panel.
@@ -152,6 +170,7 @@ export const PERSON = {
   worksFor: [{ '@id': IDS.linkup }, { '@id': IDS.lvlup }],
   founderOf: [{ '@id': IDS.linkup }, { '@id': IDS.linkyAi }],
   affiliation: [{ '@id': IDS.linkup }, { '@id': IDS.lvlup }],
+  performerIn: { '@id': IDS.prompthall },
   homeLocation: { '@type': 'Place', name: 'Harare, Zimbabwe' },
   address: { '@type': 'PostalAddress', addressLocality: 'Harare', addressCountry: 'ZW' },
   nationality: { '@type': 'Country', name: 'Zimbabwe', alternateName: 'Zimbabwean' },
@@ -164,6 +183,7 @@ export const PERSON = {
     'Built Linky AI matchmaking engine',
     'Launched LINKUP on Google Play',
     'Built a community of 77+ active founders on LINKUP',
+    'Built an audience of approximately 2,500 LinkedIn followers',
     'Invited to speak at PromptHall November 2026 Virtual Seminar',
   ],
   knowsAbout: [
@@ -179,6 +199,8 @@ export const PERSON = {
     'Community Building',
     'LINKUP',
     'Linky AI',
+    'LvlUp Ventures',
+    'Emerging Markets Startups',
     'Startup Cupid',
     'The Minister of AI',
   ],
@@ -239,6 +261,18 @@ export const LVLUP_ORG = {
   description: 'Venture ecosystem organization where Tanaka Gaadzikwa serves as a Scout.',
 };
 
+export const PROMPTHALL_EVENT = {
+  '@type': 'EducationEvent',
+  '@id': IDS.prompthall,
+  name: 'PromptHall Virtual Seminar (November 2026)',
+  description:
+    'Virtual seminar by PromptHall featuring an invited speaking appearance by Tanaka Gaadzikwa on AI, software development, and startup building.',
+  startDate: '2026-11',
+  eventAttendanceMode: 'https://schema.org/OnlineEventAttendanceMode',
+  organizer: { '@type': 'Organization', name: 'PromptHall' },
+  performer: { '@id': IDS.person },
+};
+
 export const WEBSITE = {
   '@type': 'WebSite',
   '@id': IDS.website,
@@ -246,7 +280,9 @@ export const WEBSITE = {
   name: SITE.siteName,
   alternateName: ['tanakagaadzikwa.com', 'Tanaka Gaadzikwa Blogs', 'Tanaka Gaadzikwa Official'],
   description:
-    'Official website, biography, projects and blog of Tanaka Gaadzikwa - young entrepreneur, Startup Cupid, Minister of AI and founder of LINKUP from Harare, Zimbabwe.',
+    'Official website, Public Knowledge Profile, biography, projects and blog of Tanaka Gaadzikwa — Zimbabwean technology entrepreneur, AI product builder, software developer, Scout at LvlUp Ventures, and Founder & CEO of LINKUP and Linky AI.',
+  keywords:
+    'Tanaka Gaadzikwa, Tanaka Prince Gaadzikwa, LINKUP, Linky AI, LvlUp Ventures, Startup Cupid, The Minister of AI, Artificial Intelligence, AI Agents, AI Automation, Software Development, Startup Building, Product Development, AI-Powered Networking, Entrepreneurship, Technology Innovation, Community Building, Harare Zimbabwe',
   publisher: { '@id': IDS.person },
   inLanguage: 'en',
   potentialAction: {
@@ -276,7 +312,7 @@ export const PUBLISHER_ORG = {
     '@type': 'ContactPoint',
     email: SITE.email,
     contactType: 'customer support',
-    availableLanguage: ['English'],
+    availableLanguage: ['English', 'Shona'],
   },
 };
 
@@ -323,72 +359,74 @@ export const ROUTES = [
     title: SITE.title,
     description: SITE.description,
     keywords:
-      'Tanaka Gaadzikwa, Tanaka Prince Gaadzikwa, Prince Gaadzikwa, Tanaka Gahadzikwa, Startup Cupid, Minister of AI, LINKUP, LINKUP Zimbabwe, young entrepreneur Zimbabwe, AI founder Harare',
+      'Tanaka Gaadzikwa, Tanaka Prince Gaadzikwa, Tanaka Gahadzikwa, Technology Entrepreneur, AI Product Builder, Software Developer, Founder & CEO of LINKUP, Linky AI, LvlUp Ventures, Startup Cupid, The Minister of AI, Artificial Intelligence, AI Agents, AI Automation, Startup Building, Product Development, AI-Powered Networking, Technology Innovation, Community Building, Harare Zimbabwe, English Shona, PromptHall',
     schema: 'home',
   },
   {
     path: '/about',
     priority: 0.9,
     changefreq: 'monthly',
-    title: 'About Tanaka Gaadzikwa | Biography, Story & Mission',
+    title: 'About Tanaka Gaadzikwa | Public Knowledge Profile & Bio',
     description:
-      'The full biography of Tanaka Gaadzikwa: a young entrepreneur and software builder from Harare, Zimbabwe, founder and CEO of LINKUP, known as the Startup Cupid and The Minister of AI.',
+      'Public Knowledge Profile and biography of Tanaka Gaadzikwa: Zimbabwean technology entrepreneur, AI product builder, software developer, Scout at LvlUp Ventures, and Founder & CEO of LINKUP and Linky AI.',
     keywords:
-      'Tanaka Gaadzikwa biography, about Tanaka Gaadzikwa, Tanaka Gaadzikwa story, who is Tanaka Gaadzikwa, LINKUP founder, Zimbabwe entrepreneur',
+      'Tanaka Gaadzikwa biography, Tanaka Gaadzikwa Public Knowledge Profile, about Tanaka Gaadzikwa, LINKUP founder, Linky AI founder, LvlUp Ventures scout, Artificial Intelligence, AI Agents, AI Automation, Software Development, Startup Building, Product Development, AI-Powered Networking, Technology Innovation, Community Building, Zimbabwe entrepreneur',
     schema: 'about',
   },
   {
     path: '/projects',
     priority: 0.8,
     changefreq: 'monthly',
-    title: 'Projects & Ventures by Tanaka Gaadzikwa | LINKUP and more',
+    title: 'Projects & Ventures by Tanaka Gaadzikwa | LINKUP & Linky AI',
     description:
-      'Software and ventures built by Tanaka Gaadzikwa, including LINKUP - the AI co-founder matchmaking platform with the Linky AI assistant - and other experiments in AI and product design.',
+      'Explore software and AI products built by Tanaka Gaadzikwa, including LINKUP (77+ active founders, Google Play) and Linky AI for AI-powered networking.',
     keywords:
-      'Tanaka Gaadzikwa projects, LINKUP app, Linky AI, co-founder matchmaking platform, Zimbabwe startup, software built in Zimbabwe',
+      'Tanaka Gaadzikwa projects, LINKUP app, Linky AI, AI matchmaking assistant, AI agents, AI automation, AI-powered networking, Google Play LINKUP, 77+ active founders, Zimbabwe startup',
     schema: 'projects',
   },
   {
     path: '/now',
     priority: 0.7,
     changefreq: 'weekly',
-    title: "Now | What Tanaka Gaadzikwa is working on right now",
+    title: 'Now | What Tanaka Gaadzikwa is Building Right Now',
     description:
-      'A live snapshot of what Tanaka Gaadzikwa is focused on right now: building LINKUP, studying, learning AI, and collaborating with founders and builders.',
-    keywords: 'Tanaka Gaadzikwa now, what is Tanaka Gaadzikwa doing, LINKUP progress, build in public Zimbabwe',
+      'Current focus of Tanaka Gaadzikwa in Harare, Zimbabwe: scaling LINKUP and Linky AI, AI agents and automation, secondary education, and PromptHall Nov 2026.',
+    keywords:
+      'Tanaka Gaadzikwa now, LINKUP progress, Linky AI, PromptHall November 2026, AI agents, AI automation, Zimbabwe tech founder',
     schema: 'now',
   },
   {
     path: '/blogs',
     priority: 1.0,
     changefreq: 'daily',
-    title: 'Blogs & News | Tanaka Gaadzikwa - Tech, AI & Startups',
+    title: 'Blogs & Insights | Tanaka Gaadzikwa on AI & Startups',
     description:
-      'Essays and stories on software engineering, artificial intelligence and entrepreneurship by Tanaka Gaadzikwa and guest builders. Read, publish and get indexed on Google News.',
+      'Essays on artificial intelligence, AI agents, AI automation, software development, product building, and emerging-market startups by Tanaka Gaadzikwa.',
     keywords:
-      'Tanaka Gaadzikwa blogs, tech blogs Zimbabwe, AI articles Africa, startup essays, Google News tech Zimbabwe',
+      'Tanaka Gaadzikwa blogs, Artificial Intelligence, AI Agents, AI Automation, Software Development, Startup Building, Product Development, emerging markets startups, Zimbabwe tech',
     schema: 'blogs',
   },
   {
     path: '/press',
     priority: 0.6,
     changefreq: 'monthly',
-    title: 'Tanaka Gaadzikwa Photos & Press Kit | Official Photo Library',
+    title: 'Tanaka Gaadzikwa Photos & Press Kit | Official Media',
     description:
-      'The official photo library of Tanaka Gaadzikwa: 18 high-resolution press photos of the LINKUP founder, Startup Cupid and Zimbabwean tech entrepreneur, free to use with credit.',
+      'Official photo library and press profile of Tanaka Gaadzikwa — Zimbabwean technology entrepreneur, AI product builder, and Founder & CEO of LINKUP and Linky AI.',
     image: `${SITE.origin}/images/tanaka/tanaka-gaadzikwa-beanie-field-smiling.jpg`,
     keywords:
-      'Tanaka Gaadzikwa photos, Tanaka Gaadzikwa press kit, Tanaka Gaadzikwa images, Tanaka Gaadzikwa headshot, Tanaka Gaadzikwa pictures, LINKUP founder photo, young Zimbabwean entrepreneur photos, Startup Cupid photo, Minister of AI portrait, Zimbabwe tech founder gallery',
+      'Tanaka Gaadzikwa photos, Tanaka Gaadzikwa press kit, Tanaka Gaadzikwa images, Tanaka Gaadzikwa headshot, LINKUP founder photo, Linky AI, Startup Cupid photo, The Minister of AI portrait, Zimbabwe technology entrepreneur',
     schema: 'press',
   },
   {
     path: '/contact',
     priority: 0.7,
     changefreq: 'monthly',
-    title: 'Contact Tanaka Gaadzikwa | Collaborations, Press & Speaking',
+    title: 'Contact Tanaka Gaadzikwa | Press, Speaking & LINKUP',
     description:
-      'Get in touch with Tanaka Gaadzikwa for collaborations, press, speaking or LINKUP partnerships. Email, LinkedIn, WhatsApp, Telegram and X contact details.',
-    keywords: 'contact Tanaka Gaadzikwa, Tanaka Gaadzikwa email, LINKUP contact, press Zimbabwe founder',
+      'Contact Tanaka Gaadzikwa for collaborations, speaking (including PromptHall Nov 2026), press, and LINKUP partnerships via LinkedIn, GitHub, email, and X.',
+    keywords:
+      'contact Tanaka Gaadzikwa, Tanaka Gaadzikwa LinkedIn, Tanaka Gaadzikwa GitHub, Tanaka Gaadzikwa email, LINKUP contact, LvlUp Ventures scout, speaking Harare Zimbabwe',
     schema: 'contact',
   },
   {
@@ -421,6 +459,7 @@ export default {
   LINKUP_ORG,
   LINKY_AI_APP,
   LVLUP_ORG,
+  PROMPTHALL_EVENT,
   WEBSITE,
   PUBLISHER_ORG,
   FAQ_ITEMS,
@@ -457,6 +496,7 @@ function webPageNode(path, route) {
     url: absoluteUrl(path),
     name: route.title,
     description: route.description,
+    keywords: route.keywords,
     isPartOf: { '@id': IDS.website },
     about: { '@id': IDS.person },
     primaryImageOfPage: { '@id': IDS.image },
@@ -518,6 +558,7 @@ export function buildPageGraph(path) {
     LINKUP_ORG,
     LINKY_AI_APP,
     LVLUP_ORG,
+    PROMPTHALL_EVENT,
   ];
 
   if (route.schema === 'home' || route.schema === 'about') {
@@ -529,6 +570,20 @@ export function buildPageGraph(path) {
       description: route.description,
       mainEntity: { '@id': IDS.person },
       about: { '@id': IDS.person },
+      interactionStatistic: [
+        {
+          '@type': 'InteractionCounter',
+          interactionType: 'https://schema.org/JoinAction',
+          name: 'Active Founders on LINKUP',
+          userInteractionCount: 77,
+        },
+        {
+          '@type': 'InteractionCounter',
+          interactionType: 'https://schema.org/FollowAction',
+          name: 'LinkedIn Followers',
+          userInteractionCount: 2500,
+        },
+      ],
       inLanguage: 'en',
     });
     graph.push({

@@ -136,7 +136,7 @@ export function applyPageSeo(path: string) {
   if (route.schema === 'home' || route.schema === 'about') {
     updateMetaTag('property', 'profile:first_name', PERSON.givenName);
     updateMetaTag('property', 'profile:last_name', PERSON.familyName);
-    updateMetaTag('property', 'profile:username', 'tanakaprime49');
+    updateMetaTag('property', 'profile:username', 'tanakaprince49');
   }
 }
 

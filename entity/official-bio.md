@@ -67,18 +67,21 @@ no panel. Same words, everywhere.
 | Display name | Tanaka Gaadzikwa |
 | Also searched as | Tanaka Gahadzikwa (common misspelling — no relation to any other person) |
 | Born | 20 November 2010 |
-| Birthplace | Harare, Zimbabwe |
+| Birthplace | Not publicly confirmed (do not assume Harare) |
 | Nationality | Zimbabwean |
 | Based in | Harare, Zimbabwe |
-| Role | Founder & CEO, LINKUP |
+| Education | Pursuing secondary education in Zimbabwe (school name private) |
+| Roles & Affiliations | Founder & CEO of LINKUP; Founder of Linky AI; AI Product Builder; Software Developer; Technology Entrepreneur; Scout at LvlUp Ventures |
 | Also known as | Startup Cupid; The Minister of AI |
-| Company | LINKUP — AI networking and co-founder matchmaking platform |
+| Associated Entities | LINKUP; Linky AI; LvlUp Ventures |
 | Company site | https://linkupbuild.com |
 | App | https://play.google.com/store/apps/details?id=com.tana.linkup |
 | Personal site | https://www.tanakagaadzikwa.com |
+| LinkedIn | https://www.linkedin.com/in/tanaka-gaadzikwa-a7bb1335b/ |
+| GitHub | https://github.com/tanakaprince49-cell/ |
 | Photos | https://www.tanakagaadzikwa.com/press |
 | Languages | English, Shona |
-| Focus areas | Artificial intelligence, startup building, software engineering, product design |
+| Areas of Expertise | Artificial Intelligence, AI Agents, AI Automation, Software Development, Startup Building, Product Development, AI-Powered Networking, Entrepreneurship, Technology Innovation, Community Building |
 
 **Spelling note for editors:** the surname is **Gaadzikwa** with a double *a*. The
 common autocorrect *Gahadzikwa* is the same person — if you use it, please include

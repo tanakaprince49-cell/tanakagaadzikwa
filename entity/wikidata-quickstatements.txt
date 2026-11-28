@@ -32,7 +32,7 @@ LAST|P106|Q131524
 LAST|P106|Q43845
 LAST|P21|Q6581097
 LAST|P27|Q954
-LAST|P19|Q3921
+LAST|P551|Q3921
 LAST|P569|+2010-11-20T00:00:00Z/11
 LAST|P1477|en:"Tanaka Prince Gaadzikwa"
 LAST|P735|en:"Tanaka"
@@ -40,10 +40,10 @@ LAST|P734|en:"Gaadzikwa"
 LAST|P856|"https://www.tanakagaadzikwa.com/"
 LAST|P2002|"TGaadzikwa"
 LAST|P2003|"talala2694"
-LAST|P6634|"tanaka-gaadzikwa-linkup"
+LAST|P6634|"tanaka-gaadzikwa-a7bb1335b"
 LAST|P169|PASTE_LINKUP_QID
 LAST|Llabels|en|Tanaka Gaadzikwa
-LAST|Ldescriptions|en|Zimbabwean entrepreneur, founder and CEO of LINKUP
+LAST|Ldescriptions|en|Zimbabwean technology entrepreneur, AI product builder, software developer, founder and CEO of LINKUP
 LAST|Laliases|en|Tanaka Prince Gaadzikwa
 
 # -----------------------------------------------------------------------------
