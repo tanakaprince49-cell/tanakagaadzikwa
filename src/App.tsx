@@ -9,11 +9,13 @@ import { ContactPage } from './pages/ContactPage';
 import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
 import { TermsOfServicePage } from './pages/TermsOfServicePage';
 import { PressKitPage } from './pages/PressKitPage';
+import { LinkupPage } from './pages/LinkupPage';
+import { LinkyAiPage } from './pages/LinkyAiPage';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 
 /** Every internal route the SPA owns (used for link interception + routing). */
-const INTERNAL_PATHS = ['/', '/about', '/projects', '/now', '/blogs', '/contact', '/privacy', '/terms', '/press'];
+const INTERNAL_PATHS = ['/', '/about', '/linkup', '/linky-ai', '/projects', '/now', '/blogs', '/contact', '/privacy', '/terms', '/press'];
 
 const isInternalHref = (href: string) => {
   if (!href || href.startsWith('http') || href.startsWith('mailto:') || href.startsWith('tel:')) return false;
@@ -70,6 +72,8 @@ export default function App() {
 
   const isBlogsRoute = currentPath === '/blogs' || currentPath === '/blog' || currentPath.startsWith('/blogs/');
   const isAboutRoute = currentPath === '/about';
+  const isLinkupRoute = currentPath === '/linkup';
+  const isLinkyAiRoute = currentPath === '/linky-ai';
   const isProjectsRoute = currentPath === '/projects';
   const isNowRoute = currentPath === '/now';
   const isContactRoute = currentPath === '/contact';
@@ -89,6 +93,10 @@ export default function App() {
           />
         ) : isAboutRoute ? (
           <AboutPage onOpenContact={() => navigateTo('/contact')} onNavigateHome={() => navigateTo('/')} />
+        ) : isLinkupRoute ? (
+          <LinkupPage />
+        ) : isLinkyAiRoute ? (
+          <LinkyAiPage />
         ) : isProjectsRoute ? (
           <ProjectsPage onNavigateBlogs={() => navigateTo('/blogs')} />
         ) : isNowRoute ? (

@@ -111,6 +111,8 @@ const NAV = `
   <nav aria-label="Primary">
     <a href="/">Home</a> ·
     <a href="/about">About Tanaka Gaadzikwa</a> ·
+    <a href="/linkup">LINKUP</a> ·
+    <a href="/linky-ai">Linky AI</a> ·
     <a href="/projects">Projects</a> ·
     <a href="/now">Now</a> ·
     <a href="/blogs">Blogs</a> ·
@@ -130,13 +132,13 @@ const faqMarkup = () =>
 const STATIC_BODY = {
   home: `
     <header>
-      <h1>Tanaka Gaadzikwa — Technology Entrepreneur, Founder &amp; CEO of LINKUP</h1>
+      <h1>Tanaka Gaadzikwa — Zimbabwean Technology Entrepreneur, AI Builder, Software Developer &amp; Founder of LINKUP</h1>
       <p>${esc(SITE.description)}</p>
     </header>
     <section>
       <h2>Public Knowledge Profile</h2>
       <p>${esc(PERSON.description)}</p>
-      <p>Tanaka Gaadzikwa (born November 20, 2010) is a Zimbabwean technology entrepreneur, AI product builder, software developer, Scout at LvlUp Ventures, and the Founder &amp; CEO of <strong>LINKUP</strong> and <strong>Linky AI</strong>. Currently based in Harare, Zimbabwe, he is widely known as the <strong>Startup Cupid</strong> and <strong>The Minister of AI</strong>.</p>
+      <p>Tanaka Gaadzikwa (born November 20, 2010) is a Zimbabwean technology entrepreneur, AI builder, full-stack software developer, Scout at LvlUp Ventures, and the Founder &amp; CEO of <a href="/linkup">LINKUP</a> and <a href="/linky-ai">Linky AI</a>. Currently based in Harare, Zimbabwe, he builds AI agents, AI automation, and modern web and mobile applications using TypeScript, React, React Native, Node.js, Firebase, Large Language Models, and Google Gemini AI, and is widely known as the <strong>Startup Cupid</strong> and <strong>The Minister of AI</strong>.</p>
       <ul>
         <li><strong>Full name:</strong> Tanaka Prince Gaadzikwa (Tanaka Gaadzikwa)</li>
         <li><strong>Born:</strong> November 20, 2010</li>
@@ -146,28 +148,30 @@ const STATIC_BODY = {
         <li><strong>Education:</strong> Currently pursuing secondary education in Zimbabwe</li>
         <li><strong>Languages:</strong> English, Shona</li>
         <li><strong>Recognizable titles:</strong> Startup Cupid · The Minister of AI</li>
-        <li><strong>Associated entities:</strong> <a href="https://linkupbuild.com/" rel="noopener" target="_blank">LINKUP</a> · Linky AI · LvlUp Ventures</li>
-        <li><strong>Areas of expertise:</strong> Artificial Intelligence, AI Agents, AI Automation, Software Development, Startup Building, Product Development, AI-Powered Networking, Entrepreneurship, Technology Innovation, Community Building</li>
+        <li><strong>Associated entities:</strong> <a href="https://linkupbuild.com/" rel="noopener" target="_blank">LINKUP</a> · <a href="/linky-ai">Linky AI</a> · LvlUp Ventures</li>
+        <li><strong>Areas of expertise:</strong> Artificial Intelligence, AI Agents, AI Automation, Software Development, Full-Stack Development, Startup Building, Product Development, AI-Powered Networking, Entrepreneurship, Technology Innovation, Community Building</li>
       </ul>
     </section>
     <section>
       <h2>Notable Milestones &amp; Known For</h2>
       <ul>
         <li>Founded and developed LINKUP independently, launching it on <a href="https://play.google.com/store/apps/details?id=com.tana.linkup" rel="noopener" target="_blank">Google Play</a> and <a href="https://linkupbuild.com/" rel="noopener" target="_blank">linkupbuild.com</a>.</li>
-        <li>Built Linky AI, an AI matchmaking assistant helping founders, developers, designers, and ambitious builders discover valuable connections and opportunities.</li>
+        <li>Built <a href="/linky-ai">Linky AI</a>, an AI matchmaking assistant helping founders, developers, designers, and ambitious builders discover valuable connections and opportunities.</li>
         <li>Built a community of 77+ active founders on LINKUP and an audience of approximately 2,500 LinkedIn followers.</li>
         <li>Invited to speak at PromptHall&apos;s November 2026 virtual seminar.</li>
-        <li>Advocates for overlooked founders and builders from emerging markets.</li>
+        <li>Advocates for overlooked founders and young African innovators building startups from emerging markets.</li>
       </ul>
     </section>
     <section>
       <h2>Explore</h2>
       <ul>
         <li><a href="/about">Read the full biography of Tanaka Gaadzikwa</a></li>
-        <li><a href="/projects">See the projects and products he has built</a></li>
-        <li><a href="/now">What he is working on right now</a></li>
-        <li><a href="/blogs">Essays and stories on AI, software and startups</a></li>
-        <li><a href="/contact">Contact and collaboration details</a></li>
+        <li><a href="/linkup">Explore LINKUP — AI Networking &amp; Co-Founder Matchmaking</a></li>
+        <li><a href="/linky-ai">Explore Linky AI — LINKUP&apos;s AI Matchmaking Assistant</a></li>
+        <li><a href="/projects">See software engineering projects and technical stack</a></li>
+        <li><a href="/now">What he is building right now in Harare, Zimbabwe</a></li>
+        <li><a href="/blogs">Essays and insights on AI, software development and startups</a></li>
+        <li><a href="/contact">Contact, partnerships and speaking details</a></li>
       </ul>
     </section>
     <section>
@@ -218,27 +222,56 @@ const STATIC_BODY = {
       <p>Verified profiles: ${SOCIAL_LINKS}</p>
     </footer>`,
 
+  linkup: `
+    <header>
+      <h1>LINKUP — AI-Powered Networking &amp; Co-Founder Matchmaking Platform</h1>
+      <p>Founded by Zimbabwean technology entrepreneur Tanaka Gaadzikwa in Harare, Zimbabwe.</p>
+    </header>
+    <section>
+      <h2>What is LINKUP?</h2>
+      <p>LINKUP (<a href="https://linkupbuild.com/" rel="noopener" target="_blank">linkupbuild.com</a>) is an AI-powered networking and co-founder matchmaking platform connecting founders, software developers, product designers, and ambitious builders. Available on <a href="https://play.google.com/store/apps/details?id=com.tana.linkup" rel="noopener" target="_blank">Google Play</a> and the web, LINKUP connects a community of 77+ active founders.</p>
+      <ul>
+        <li><strong>Founder &amp; CEO:</strong> <a href="/about">Tanaka Gaadzikwa</a></li>
+        <li><strong>AI Assistant:</strong> <a href="/linky-ai">Linky AI</a></li>
+        <li><strong>Focus:</strong> AI co-founder matching, developer networking, designer networking, startup collaboration</li>
+        <li><strong>Stack:</strong> TypeScript, React, React Native, Node.js REST APIs, Firebase, vector semantic matching</li>
+      </ul>
+    </section>
+    <footer><p>Explore more: <a href="/linky-ai">Linky AI</a> · <a href="/projects">Projects</a> · <a href="/about">Biography</a></p></footer>`,
+
+  linkyAi: `
+    <header>
+      <h1>Linky AI — Intelligent AI Matchmaking Assistant by Tanaka Gaadzikwa</h1>
+      <p>Conversational AI matchmaking engine powering LINKUP for founders, developers, and startup builders.</p>
+    </header>
+    <section>
+      <h2>What is Linky AI?</h2>
+      <p>Linky AI is LINKUP&apos;s intelligent matchmaking assistant created by <a href="/about">Tanaka Gaadzikwa</a>. Using Large Language Models (LLMs), natural language processing, and AI agent workflows, Linky AI helps entrepreneurs and developers discover compatible co-founders, collaborators, and startup opportunities on <a href="/linkup">LINKUP</a>.</p>
+    </section>
+    <footer><p>Explore more: <a href="/linkup">LINKUP Platform</a> · <a href="/projects">Projects</a> · <a href="/about">Biography</a></p></footer>`,
+
   projects: `
     <header>
-      <h1>Projects &amp; Ventures by Tanaka Gaadzikwa</h1>
-      <p>Software built to solve real-world friction.</p>
+      <h1>Projects &amp; Engineering by Tanaka Gaadzikwa</h1>
+      <p>Full-stack software, AI agents, AI automation, and web &amp; mobile applications built from Harare, Zimbabwe.</p>
     </header>
     <article>
-      <h2>LINKUP — AI co-founder matchmaking platform</h2>
-      <p>LINKUP is an AI-driven matchmaking platform created by Tanaka Gaadzikwa. Featuring an intelligent conversational assistant named <strong>Linky</strong>, it connects ambitious developers, designers, founders and students so they can build startups and high-impact projects together.</p>
+      <h2><a href="/linkup">LINKUP</a> — AI co-founder matchmaking platform</h2>
+      <p>LINKUP is an AI-driven matchmaking platform created by Tanaka Gaadzikwa. Featuring <a href="/linky-ai">Linky AI</a>, it connects ambitious developers, designers, founders and builders so they can launch startups together.</p>
       <ul>
         <li><strong>Problem:</strong> early-stage founders and builders waste months on cold outreach across scattered social platforms, and traditional networks reward resumes instead of shipping velocity and complementary skills.</li>
-        <li><strong>Solution:</strong> intent-driven matchmaking — Linky converses in natural language to understand a startup idea, technical capability and working rhythm, then introduces complementary creators.</li>
+        <li><strong>Solution:</strong> intent-driven AI matchmaking — Linky AI converses in natural language to understand a startup idea, technical capability and working rhythm, then introduces complementary creators.</li>
         <li><strong>Features:</strong> Linky AI assistant, the Startup Cupid match engine, proof-of-work profiles, Android + web access.</li>
-        <li><strong>Stack:</strong> Android (Google Play), TypeScript, React, Tailwind CSS, Node.js REST engine, vector semantic matching.</li>
-        <li><strong>Status:</strong> Live beta on <a href="https://play.google.com/store/apps/details?id=com.tana.linkup" rel="noopener" target="_blank">Google Play</a> and at <a href="https://linkupbuild.com/" rel="noopener" target="_blank">linkupbuild.com</a>.</li>
+        <li><strong>Stack:</strong> Android (Google Play), TypeScript, React, React Native, Tailwind CSS, Node.js REST APIs, Firebase, serverless cloud architecture, and LLMs.</li>
+        <li><strong>Status:</strong> Live on <a href="https://play.google.com/store/apps/details?id=com.tana.linkup" rel="noopener" target="_blank">Google Play</a> and at <a href="https://linkupbuild.com/" rel="noopener" target="_blank">linkupbuild.com</a> with 77+ active founders.</li>
       </ul>
     </article>
     <section>
       <h2>Other work</h2>
       <ul>
+        <li><a href="/linky-ai"><strong>Linky AI</strong></a> — AI matchmaking and networking assistant built with LLMs and semantic retrieval.</li>
         <li><strong>Tanaka Gaadzikwa Blogs &amp; News</strong> — an open publishing platform for essays on AI, software engineering and building startups from Zimbabwe. <a href="/blogs">Read the blogs</a>.</li>
-        <li><strong>Harare builder meetups</strong> — informal weekend sessions helping students and independent creators ship public GitHub repos and live products. <a href="/now">See what's happening now</a>.</li>
+        <li><strong>GitHub Open-Source &amp; Engineering</strong> — TypeScript, React, Node.js, and AI workflow automation projects at <a href="https://github.com/tanakaprince49-cell/" rel="noopener" target="_blank">github.com/tanakaprince49-cell</a>.</li>
       </ul>
     </section>`,
 

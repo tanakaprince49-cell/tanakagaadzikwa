@@ -22,19 +22,19 @@ export const Footer: React.FC = () => {
             <span className="text-white">TANAKA</span> <span className="text-sky-400">GAADZIKWA</span>
           </span>
           <div className="flex flex-wrap items-center justify-center md:justify-end gap-6">
-            <a href="https://instagram.com/talala2694?dlrf=MTNya21lMmQyNzFwMg%3D%3D" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors">
+            <a href="https://instagram.com/talala2694" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors" title="Instagram">
               <InstagramLogo className="w-8 h-8" />
             </a>
-            <a href="https://youtube.com/@neverletbrocook0?si=GGts26pCPyj8Mv1t" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors">
+            <a href="https://youtube.com/@neverletbrocook0" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors" title="YouTube">
               <YouTubeLogo className="w-8 h-8" />
             </a>
-            <a href="https://x.com/TGaadzikwa" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors">
+            <a href="https://x.com/TGaadzikwa" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors" title="X (Twitter)">
               <XLogo className="w-8 h-8" />
             </a>
             <a href="https://play.google.com/store/apps/details?id=com.tana.linkup" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors" title="Download LINKUP on Google Play">
               <GooglePlayLogo className="w-8 h-8" />
             </a>
-            <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors" title="WhatsApp">
+            <a href="https://wa.me/263780011810" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors" title="WhatsApp">
               <WhatsAppLogo className="w-8 h-8" />
             </a>
             <a href="https://t.me/tanaka_93" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors" title="Telegram">
@@ -43,10 +43,10 @@ export const Footer: React.FC = () => {
             <a href="https://www.linkedin.com/in/tanaka-gaadzikwa-a7bb1335b/" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors" title="LinkedIn">
               <LinkedInLogo className="w-8 h-8" />
             </a>
-            <a href="mailto:tanakaprince49@gmail.com" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors">
+            <a href="mailto:tanakaprince49@gmail.com" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors" title="Email">
               <GmailLogo className="w-8 h-8" />
             </a>
-            <a href="https://linkupbuild.com/" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors">
+            <a href="https://linkupbuild.com/" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors" title="LINKUP">
               <LinkupLogo className="w-8 h-8" />
             </a>
           </div>
@@ -61,6 +61,12 @@ export const Footer: React.FC = () => {
             <a href="/about" className="hover:text-white transition-colors">
               About
             </a>
+            <a href="/linkup" className="hover:text-white transition-colors">
+              LINKUP
+            </a>
+            <a href="/linky-ai" className="hover:text-white transition-colors">
+              Linky AI
+            </a>
             <a href="/projects" className="hover:text-white transition-colors">
               Projects
             </a>
@@ -73,17 +79,14 @@ export const Footer: React.FC = () => {
             <a href="/contact" className="hover:text-white transition-colors">
               Contact
             </a>
+            <a href="https://github.com/tanakaprince49-cell/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
+              GitHub
+            </a>
             <a href="/privacy" className="hover:text-white transition-colors">
               Privacy Policy
             </a>
             <a href="/terms" className="hover:text-white transition-colors">
               Terms of Service
-            </a>
-            <a href="https://linkupbuild.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
-              LINKUP Platform
-            </a>
-            <a href="mailto:tanakaprince49@gmail.com" className="hover:text-white transition-colors">
-              Direct Contact
             </a>
           </div>
 

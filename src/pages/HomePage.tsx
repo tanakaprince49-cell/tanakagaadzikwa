@@ -278,7 +278,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
               </div>
 
               <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
-                <strong className="text-white">Tanaka Gaadzikwa</strong> is a Zimbabwean technology entrepreneur, AI product builder, software developer, and founder &amp; CEO of <strong className="text-white">LINKUP</strong>, based in Harare, Zimbabwe. Best known for founding LINKUP and developing <strong className="text-white">Linky AI</strong> to connect founders, developers, and builders worldwide, he is widely recognized as the <strong className="text-sky-300">Startup Cupid</strong> and <strong className="text-sky-300">The Minister of AI</strong>.
+                <strong className="text-white">Tanaka Gaadzikwa</strong> is a Zimbabwean technology entrepreneur, AI builder, full-stack software developer, and founder &amp; CEO of <a href="/linkup" className="text-white hover:text-sky-300 underline decoration-white/30 font-semibold">LINKUP</a>, based in Harare, Zimbabwe. Best known for founding LINKUP and developing <a href="/linky-ai" className="text-white hover:text-sky-300 underline decoration-white/30 font-semibold">Linky AI</a> to connect founders, developers, and builders worldwide, he builds AI agents, AI automation, and modern web and mobile apps with TypeScript, React, React Native, Node.js, Firebase, LLMs, and Google Gemini AI. He is widely known as the <strong className="text-sky-300">Startup Cupid</strong> and <strong className="text-sky-300">The Minister of AI</strong>.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
@@ -298,9 +298,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
                   <div className="text-zinc-400 text-[11px]">Languages: English, Shona</div>
                 </div>
                 <div className="p-4 rounded-2xl bg-[#0F172A]/80 border border-[#1E293B] space-y-1">
-                  <div className="text-zinc-400 font-mono text-[10px] uppercase tracking-wider">Known For</div>
-                  <div className="text-white font-medium">LINKUP, Linky AI, Emerging-Market Founders</div>
-                  <div className="text-zinc-400 text-[11px]">AI agents, automation &amp; software engineering</div>
+                  <div className="text-zinc-400 font-mono text-[10px] uppercase tracking-wider">Engineering &amp; AI Stack</div>
+                  <div className="text-white font-medium">AI Agents, LLMs, Gemini AI, TypeScript</div>
+                  <div className="text-zinc-400 text-[11px]">React, React Native, Node.js, Firebase, REST APIs, Serverless</div>
                 </div>
                 <div className="p-4 rounded-2xl bg-[#0F172A]/80 border border-[#1E293B] space-y-1">
                   <div className="text-zinc-400 font-mono text-[10px] uppercase tracking-wider">Notable Milestones</div>
@@ -308,9 +308,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
                   <div className="text-zinc-400 text-[11px]">~2,500 LinkedIn followers · PromptHall Nov 2026 Seminar invite</div>
                 </div>
                 <div className="p-4 rounded-2xl bg-[#0F172A]/80 border border-[#1E293B] space-y-1">
-                  <div className="text-zinc-400 font-mono text-[10px] uppercase tracking-wider">Official Profiles</div>
+                  <div className="text-zinc-400 font-mono text-[10px] uppercase tracking-wider">Dedicated Pages &amp; Profiles</div>
                   <div className="flex flex-wrap gap-x-3 gap-y-1 text-sky-400 font-medium">
-                    <a href="https://linkupbuild.com" target="_blank" rel="noopener noreferrer" className="hover:underline">LINKUP</a>
+                    <a href="/about" className="hover:underline">Biography</a>
+                    <a href="/linkup" className="hover:underline">LINKUP</a>
+                    <a href="/linky-ai" className="hover:underline">Linky AI</a>
+                    <a href="/projects" className="hover:underline">Projects</a>
                     <a href="https://www.linkedin.com/in/tanaka-gaadzikwa-a7bb1335b/" target="_blank" rel="noopener noreferrer" className="hover:underline">LinkedIn</a>
                     <a href="https://github.com/tanakaprince49-cell/" target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</a>
                   </div>
@@ -707,7 +710,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
                   <div className="p-5 rounded-2xl liquid-glass border-[#1E293B]/80 space-y-2">
                     <h4 className="font-serif text-base text-white">Linky AI Assistant</h4>
                     <p className="text-xs text-zinc-300 leading-relaxed">
-                      LINKUP features Linky, a conversational AI assistant that supports discovery by helping users express what they are looking for in natural language and identifying matching profiles.
+                      LINKUP features <a href="/linky-ai" className="text-sky-400 hover:underline font-medium">Linky AI</a>, a conversational AI matchmaking assistant that understands what founders and developers are building in natural language and identifies matching collaborators. <a href="/linkup" className="text-sky-400 hover:underline">Read full LINKUP overview →</a>
                     </p>
                   </div>
                 </div>

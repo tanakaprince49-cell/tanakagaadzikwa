@@ -157,14 +157,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenContact }) => {
             That realization sparked <strong className="text-white">LINKUP</strong>. I wanted to build a platform that matches founders using natural-language intent and verified proof-of-work rather than corporate titles. It is currently my primary focus, running in closed beta cohorts with builders across Southern Africa and beyond.
           </p>
           
-          <div className="p-4 rounded-xl bg-[#0F1420] border border-[#1F293D] flex items-center justify-between text-xs">
-            <span className="text-[#94A3B8]">Interested in how LINKUP works under the hood?</span>
-            <a
-              href="/projects"
-              className="text-[#38BDF8] hover:underline font-medium"
-            >
-              Explore LINKUP Architecture →
-            </a>
+          <div className="p-4 rounded-xl bg-[#0F1420] border border-[#1F293D] flex flex-wrap items-center justify-between gap-3 text-xs">
+            <span className="text-[#94A3B8]">Interested in how LINKUP and Linky AI work under the hood?</span>
+            <div className="flex flex-wrap gap-4">
+              <a href="/linkup" className="text-[#38BDF8] hover:underline font-medium">LINKUP →</a>
+              <a href="/linky-ai" className="text-[#38BDF8] hover:underline font-medium">Linky AI →</a>
+              <a href="/projects" className="text-[#38BDF8] hover:underline font-medium">All Projects →</a>
+            </div>
           </div>
         </section>
 

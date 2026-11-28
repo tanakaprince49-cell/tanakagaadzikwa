@@ -147,6 +147,8 @@ export function resetHomeSeo() {
 
 export const setHomeSeo = resetHomeSeo;
 export const setAboutSeo = () => applyPageSeo('/about');
+export const setLinkupSeo = () => applyPageSeo('/linkup');
+export const setLinkyAiSeo = () => applyPageSeo('/linky-ai');
 export const setProjectsSeo = () => applyPageSeo('/projects');
 export const setNowSeo = () => applyPageSeo('/now');
 export const setContactSeo = () => applyPageSeo('/contact');
