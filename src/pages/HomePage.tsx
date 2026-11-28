@@ -257,6 +257,67 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
               ))}
             </div>
 
+            {/* Public Knowledge Profile Summary Card */}
+            <div className="liquid-glass-card rounded-3xl p-7 sm:p-10 border border-[#1E293B]/80 space-y-6 shadow-xl">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#1E293B]/70 pb-5">
+                <div className="space-y-1">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-sky-400">
+                    Public Knowledge Profile
+                  </span>
+                  <h3 className="font-serif text-2xl sm:text-3xl text-white font-normal">
+                    Tanaka Gaadzikwa — Quick Facts
+                  </h3>
+                </div>
+                <button
+                  onClick={() => selectHeadline('about')}
+                  className="inline-flex items-center gap-1.5 text-xs font-serif uppercase tracking-wider text-sky-400 hover:text-white transition-colors cursor-pointer self-start sm:self-center"
+                >
+                  <span>Full Biography</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
+
+              <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                <strong className="text-white">Tanaka Gaadzikwa</strong> is a Zimbabwean technology entrepreneur, AI product builder, software developer, and founder &amp; CEO of <strong className="text-white">LINKUP</strong>, based in Harare, Zimbabwe. Best known for founding LINKUP and developing <strong className="text-white">Linky AI</strong> to connect founders, developers, and builders worldwide, he is widely recognized as the <strong className="text-sky-300">Startup Cupid</strong> and <strong className="text-sky-300">The Minister of AI</strong>.
+              </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
+                <div className="p-4 rounded-2xl bg-[#0F172A]/80 border border-[#1E293B] space-y-1">
+                  <div className="text-zinc-400 font-mono text-[10px] uppercase tracking-wider">Born &amp; Nationality</div>
+                  <div className="text-white font-medium">November 20, 2010 · Zimbabwean</div>
+                  <div className="text-zinc-400 text-[11px]">Based in Harare, Zimbabwe</div>
+                </div>
+                <div className="p-4 rounded-2xl bg-[#0F172A]/80 border border-[#1E293B] space-y-1">
+                  <div className="text-zinc-400 font-mono text-[10px] uppercase tracking-wider">Roles &amp; Affiliations</div>
+                  <div className="text-white font-medium">Founder &amp; CEO of LINKUP · Founder of Linky AI</div>
+                  <div className="text-zinc-400 text-[11px]">AI Product Builder · Software Developer · Scout at LvlUp Ventures</div>
+                </div>
+                <div className="p-4 rounded-2xl bg-[#0F172A]/80 border border-[#1E293B] space-y-1">
+                  <div className="text-zinc-400 font-mono text-[10px] uppercase tracking-wider">Education &amp; Languages</div>
+                  <div className="text-white font-medium">Secondary education in Zimbabwe</div>
+                  <div className="text-zinc-400 text-[11px]">Languages: English, Shona</div>
+                </div>
+                <div className="p-4 rounded-2xl bg-[#0F172A]/80 border border-[#1E293B] space-y-1">
+                  <div className="text-zinc-400 font-mono text-[10px] uppercase tracking-wider">Known For</div>
+                  <div className="text-white font-medium">LINKUP, Linky AI, Emerging-Market Founders</div>
+                  <div className="text-zinc-400 text-[11px]">AI agents, automation &amp; software engineering</div>
+                </div>
+                <div className="p-4 rounded-2xl bg-[#0F172A]/80 border border-[#1E293B] space-y-1">
+                  <div className="text-zinc-400 font-mono text-[10px] uppercase tracking-wider">Notable Milestones</div>
+                  <div className="text-white font-medium">77+ active founders on LINKUP · Google Play launch</div>
+                  <div className="text-zinc-400 text-[11px]">~2,500 LinkedIn followers · PromptHall Nov 2026 Seminar invite</div>
+                </div>
+                <div className="p-4 rounded-2xl bg-[#0F172A]/80 border border-[#1E293B] space-y-1">
+                  <div className="text-zinc-400 font-mono text-[10px] uppercase tracking-wider">Official Profiles</div>
+                  <div className="flex flex-wrap gap-x-3 gap-y-1 text-sky-400 font-medium">
+                    <a href="https://linkupbuild.com" target="_blank" rel="noopener noreferrer" className="hover:underline">LINKUP</a>
+                    <a href="https://www.linkedin.com/in/tanaka-gaadzikwa-a7bb1335b/" target="_blank" rel="noopener noreferrer" className="hover:underline">LinkedIn</a>
+                    <a href="https://github.com/tanakaprince49-cell/" target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
             {/* Blogs Direct Highlight Card */}
             {onNavigateToBlogs && (
               <div 
@@ -314,10 +375,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
                 01. About Tanaka Gaadzikwa
               </span>
               <h1 className="font-serif text-3xl sm:text-5xl font-normal text-white tracking-tight leading-tight">
-                Young Entrepreneur · Software Builder · AI Enthusiast
+                Technology Entrepreneur · AI Product Builder · Software Developer
               </h1>
               <p className="text-sm sm:text-base text-zinc-300 max-w-2xl mx-auto leading-relaxed">
-                Building technology, exploring artificial intelligence, and creating global opportunities from Harare, Zimbabwe.
+                Founder &amp; CEO of LINKUP, Founder of Linky AI, and Scout at LvlUp Ventures — building products and opportunities from Harare, Zimbabwe.
               </p>
             </header>
 
@@ -325,26 +386,97 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
             <div className="liquid-glass-card rounded-3xl p-8 sm:p-12 space-y-8 border-[#1E293B]/80 shadow-2xl shadow-[#060A17]">
               <div className="space-y-6 text-zinc-200 leading-relaxed text-base">
                 <p>
-                  I&apos;m <strong className="text-white">Tanaka Gaadzikwa</strong> (born November 20, 2010), a young entrepreneur and software builder based in Harare, Zimbabwe. I&apos;m interested in technology, artificial intelligence, and entrepreneurship, particularly how software can solve real problems and help people access opportunities they might otherwise struggle to find.
+                  <strong className="text-white">Tanaka Gaadzikwa</strong> (Tanaka Prince Gaadzikwa, born November 20, 2010) is a Zimbabwean technology entrepreneur, AI product builder, software developer, and founder &amp; CEO of <strong className="text-white">LINKUP</strong>, currently based in Harare, Zimbabwe. He is widely known as the <strong className="text-sky-300">Startup Cupid</strong> and <strong className="text-sky-300">The Minister of AI</strong>.
                 </p>
                 <p>
-                  My journey began with curiosity about what technology makes possible. That curiosity grew into a desire to build things myself—not just explore existing products, but develop my own ideas, experiment with emerging technologies, and turn concepts into working software.
+                  He founded <strong className="text-white">LINKUP</strong> independently as an AI-powered networking platform designed to connect founders, developers, designers, and ambitious builders through intelligent matchmaking. Its AI matchmaking assistant, <strong className="text-white">Linky AI</strong>, helps users discover valuable people, collaborators, and opportunities.
                 </p>
                 <p>
-                  Today, my primary venture is <strong className="text-white">LINKUP</strong>, an AI-powered networking and matchmaking platform designed to help founders, developers, designers, and other ambitious people discover potential collaborators.
+                  Alongside leading LINKUP and building Linky AI, Tanaka serves as a <strong className="text-white">Scout at LvlUp Ventures</strong> while currently pursuing his secondary education in Zimbabwe. His focus spans artificial intelligence, AI agents, AI automation, software engineering, product development, and advocating for overlooked founders and builders from emerging markets.
                 </p>
                 <p>
-                  Building a startup while continuing my education has taught me that entrepreneurship involves much more than writing code. It requires understanding people, questioning assumptions, communicating ideas, learning from feedback, and staying committed when progress is slower than expected.
-                </p>
-                <p>
-                  I&apos;m particularly interested in the intersection of AI and human collaboration: how intelligent systems can help people discover the right connections, find complementary skills, and turn ambitious ideas into meaningful projects.
-                </p>
-                <p>
-                  I believe meaningful technology can be built from anywhere. Being based in Zimbabwe is part of my story, not a boundary on what I can explore or create.
+                  Based in Harare, Zimbabwe, Tanaka is passionate about demonstrating that innovative technology companies can be built from emerging markets and that talent is not limited by geography.
                 </p>
                 <p className="text-sky-300 italic font-serif">
                   &ldquo;I&apos;m not here to pretend I&apos;ve figured everything out. I&apos;m here to build, learn, and see how far execution can take me.&rdquo;
                 </p>
+              </div>
+
+              {/* Public Knowledge Profile Facts */}
+              <div className="pt-6 border-t border-[#1E293B]/80 space-y-4">
+                <h2 className="font-serif text-xl sm:text-2xl text-white">Public Knowledge Profile</h2>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                  <div className="p-3.5 rounded-xl bg-[#0F172A]/80 border border-[#1E293B] flex justify-between gap-3">
+                    <span className="text-zinc-400">Full Name</span>
+                    <span className="text-white font-medium text-right">Tanaka Prince Gaadzikwa</span>
+                  </div>
+                  <div className="p-3.5 rounded-xl bg-[#0F172A]/80 border border-[#1E293B] flex justify-between gap-3">
+                    <span className="text-zinc-400">Born</span>
+                    <span className="text-white font-medium text-right">November 20, 2010</span>
+                  </div>
+                  <div className="p-3.5 rounded-xl bg-[#0F172A]/80 border border-[#1E293B] flex justify-between gap-3">
+                    <span className="text-zinc-400">Nationality &amp; Base</span>
+                    <span className="text-white font-medium text-right">Zimbabwean · Harare, Zimbabwe</span>
+                  </div>
+                  <div className="p-3.5 rounded-xl bg-[#0F172A]/80 border border-[#1E293B] flex justify-between gap-3">
+                    <span className="text-zinc-400">Education</span>
+                    <span className="text-white font-medium text-right">Secondary education in Zimbabwe</span>
+                  </div>
+                  <div className="p-3.5 rounded-xl bg-[#0F172A]/80 border border-[#1E293B] flex justify-between gap-3">
+                    <span className="text-zinc-400">Languages</span>
+                    <span className="text-white font-medium text-right">English, Shona</span>
+                  </div>
+                  <div className="p-3.5 rounded-xl bg-[#0F172A]/80 border border-[#1E293B] flex justify-between gap-3">
+                    <span className="text-zinc-400">Known As</span>
+                    <span className="text-sky-300 font-medium text-right">Startup Cupid · The Minister of AI</span>
+                  </div>
+                  <div className="p-3.5 rounded-xl bg-[#0F172A]/80 border border-[#1E293B] sm:col-span-2 flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-3">
+                    <span className="text-zinc-400 shrink-0">Roles &amp; Associated Entities</span>
+                    <span className="text-white font-medium sm:text-right">
+                      Founder &amp; CEO of LINKUP · Founder of Linky AI · AI Product Builder · Software Developer · Technology Entrepreneur · Scout at LvlUp Ventures
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Notable Milestones & Areas of Expertise */}
+              <div className="pt-6 border-t border-[#1E293B]/80 grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="space-y-3">
+                  <h3 className="font-serif text-lg text-white">Notable Milestones</h3>
+                  <ul className="space-y-2 text-xs text-zinc-300 leading-relaxed list-disc pl-4">
+                    <li>Founded and developed <strong className="text-white">LINKUP</strong> independently.</li>
+                    <li>Built the AI-powered matchmaking engine <strong className="text-white">Linky AI</strong>.</li>
+                    <li>Launched LINKUP natively on <strong className="text-white">Google Play</strong> and web.</li>
+                    <li>Built a community of <strong className="text-white">77+ active founders</strong> on LINKUP.</li>
+                    <li>Grew a professional audience of approximately <strong className="text-white">2,500 LinkedIn followers</strong>.</li>
+                    <li>Invited to speak at <strong className="text-white">PromptHall&apos;s November 2026</strong> virtual seminar.</li>
+                  </ul>
+                </div>
+
+                <div className="space-y-3">
+                  <h3 className="font-serif text-lg text-white">Areas of Expertise</h3>
+                  <div className="flex flex-wrap gap-2">
+                    {[
+                      'Artificial Intelligence',
+                      'AI Agents',
+                      'AI Automation',
+                      'Software Development',
+                      'Startup Building',
+                      'Product Development',
+                      'AI-Powered Networking',
+                      'Entrepreneurship',
+                      'Technology Innovation',
+                      'Community Building',
+                    ].map((skill) => (
+                      <span
+                        key={skill}
+                        className="px-2.5 py-1 rounded-lg bg-[#0F172A] border border-[#1E293B] text-[11px] text-zinc-200"
+                      >
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
+                </div>
               </div>
 
               {/* Verified Links */}
@@ -353,13 +485,17 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
                   <GooglePlayLogo className="w-4 h-4 shrink-0 text-white" />
                   <span className="text-xs text-white font-medium">Download on Google Play</span>
                 </a>
-                <a href="https://www.linkupbuild.com/" target="_blank" rel="noopener noreferrer" className="liquid-glass px-4 py-2.5 rounded-xl flex items-center gap-2 hover:border-white hover:scale-105 transition-all">
+                <a href="https://linkupbuild.com/" target="_blank" rel="noopener noreferrer" className="liquid-glass px-4 py-2.5 rounded-xl flex items-center gap-2 hover:border-white hover:scale-105 transition-all">
                   <LinkupLogo className="w-4 h-4 shrink-0 text-white" />
                   <span className="text-xs text-white font-medium">LINKUP Web Platform</span>
                 </a>
-                <a href="https://www.linkedin.com/in/tanaka-gaadzikwa-linkup/" target="_blank" rel="noopener noreferrer" className="liquid-glass px-4 py-2.5 rounded-xl flex items-center gap-2 hover:border-blue-400 hover:scale-105 transition-all">
+                <a href="https://www.linkedin.com/in/tanaka-gaadzikwa-a7bb1335b/" target="_blank" rel="noopener noreferrer" className="liquid-glass px-4 py-2.5 rounded-xl flex items-center gap-2 hover:border-blue-400 hover:scale-105 transition-all">
                   <LinkedInLogo className="w-4 h-4 shrink-0" />
                   <span className="text-xs text-white font-medium">LinkedIn Profile</span>
+                </a>
+                <a href="https://github.com/tanakaprince49-cell/" target="_blank" rel="noopener noreferrer" className="liquid-glass px-4 py-2.5 rounded-xl flex items-center gap-2 hover:border-sky-400 hover:scale-105 transition-all">
+                  <Code2 className="w-4 h-4 shrink-0 text-sky-400" />
+                  <span className="text-xs text-white font-medium">GitHub</span>
                 </a>
               </div>
             </div>
@@ -862,7 +998,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
                 <TelegramLogo className="w-6 h-6 text-white" />
                 <span className="text-xs font-medium text-white">Telegram</span>
               </a>
-              <a href="https://www.linkedin.com/in/tanaka-gaadzikwa-linkup/" target="_blank" rel="noopener noreferrer" className="liquid-glass p-4 rounded-2xl flex flex-col items-center justify-center gap-2.5 hover:border-blue-400 hover:bg-blue-950/30 hover:scale-105 transition-all text-center group" title="LinkedIn">
+              <a href="https://www.linkedin.com/in/tanaka-gaadzikwa-a7bb1335b/" target="_blank" rel="noopener noreferrer" className="liquid-glass p-4 rounded-2xl flex flex-col items-center justify-center gap-2.5 hover:border-blue-400 hover:bg-blue-950/30 hover:scale-105 transition-all text-center group" title="LinkedIn">
                 <LinkedInLogo className="w-6 h-6 text-white" />
                 <span className="text-xs font-medium text-white">LinkedIn</span>
               </a>

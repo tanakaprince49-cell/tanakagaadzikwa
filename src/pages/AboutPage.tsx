@@ -25,9 +25,61 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenContact }) => {
           </h1>
 
           <p className="text-lg text-[#94A3B8] leading-relaxed max-w-2xl">
-            Software builder, entrepreneur, and founder. Passionate about artificial intelligence, startup collaboration, and proving that transformative technology can be built from anywhere.
+            Zimbabwean technology entrepreneur, AI product builder, software developer, Founder &amp; CEO of LINKUP, Founder of Linky AI, and Scout at LvlUp Ventures — based in Harare, Zimbabwe.
           </p>
         </header>
+
+        {/* Public Knowledge Profile & Quick Facts */}
+        <section className="rounded-2xl bg-[#111724] border border-[#1E273A] p-6 sm:p-8 space-y-6">
+          <div className="space-y-2">
+            <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight">
+              Public Knowledge Profile
+            </h2>
+            <p className="text-xs sm:text-sm text-[#CBD5E1] leading-relaxed">
+              <strong className="text-white">Tanaka Gaadzikwa</strong> (Tanaka Prince Gaadzikwa) is best described as a technology entrepreneur and AI builder, known as the <strong className="text-[#38BDF8]">Startup Cupid</strong> and <strong className="text-[#38BDF8]">The Minister of AI</strong>, for founding <strong className="text-white">LINKUP</strong> and developing <strong className="text-white">Linky AI</strong> to connect founders and builders worldwide.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div className="p-3.5 rounded-xl bg-[#0B1120] border border-[#1E273A]">
+              <span className="text-[#64748B] block">Born &amp; Nationality</span>
+              <span className="text-white font-medium">November 20, 2010 · Zimbabwean</span>
+            </div>
+            <div className="p-3.5 rounded-xl bg-[#0B1120] border border-[#1E273A]">
+              <span className="text-[#64748B] block">Current Base</span>
+              <span className="text-white font-medium">Harare, Zimbabwe</span>
+            </div>
+            <div className="p-3.5 rounded-xl bg-[#0B1120] border border-[#1E273A]">
+              <span className="text-[#64748B] block">Roles &amp; Affiliations</span>
+              <span className="text-white font-medium">Founder &amp; CEO of LINKUP · Founder of Linky AI · AI Product Builder · Software Developer · Technology Entrepreneur · Scout at LvlUp Ventures</span>
+            </div>
+            <div className="p-3.5 rounded-xl bg-[#0B1120] border border-[#1E273A]">
+              <span className="text-[#64748B] block">Education &amp; Languages</span>
+              <span className="text-white font-medium">Pursuing secondary education in Zimbabwe · English, Shona</span>
+            </div>
+            <div className="p-3.5 rounded-xl bg-[#0B1120] border border-[#1E273A] sm:col-span-2">
+              <span className="text-[#64748B] block mb-1">Notable Milestones</span>
+              <ul className="text-[#CBD5E1] list-disc pl-4 space-y-1">
+                <li>Founded and developed LINKUP independently &amp; launched on Google Play</li>
+                <li>Built Linky AI matchmaking engine and grew 77+ active founders on LINKUP</li>
+                <li>Built an audience of approximately 2,500 LinkedIn followers</li>
+                <li>Invited to speak at PromptHall&apos;s November 2026 virtual seminar</li>
+              </ul>
+            </div>
+            <div className="p-3.5 rounded-xl bg-[#0B1120] border border-[#1E273A] sm:col-span-2">
+              <span className="text-[#64748B] block mb-1">Areas of Expertise &amp; Official Profiles</span>
+              <p className="text-[#CBD5E1] mb-2">
+                Artificial Intelligence · AI Agents · AI Automation · Software Development · Startup Building · Product Development · AI-Powered Networking · Entrepreneurship · Technology Innovation · Community Building
+              </p>
+              <div className="flex flex-wrap gap-4 text-[#38BDF8] font-medium">
+                <a href="https://tanakagaadzikwa.com" className="hover:underline">tanakagaadzikwa.com</a>
+                <a href="https://linkupbuild.com" target="_blank" rel="noopener noreferrer" className="hover:underline">linkupbuild.com</a>
+                <a href="https://www.linkedin.com/in/tanaka-gaadzikwa-a7bb1335b/" target="_blank" rel="noopener noreferrer" className="hover:underline">LinkedIn</a>
+                <a href="https://github.com/tanakaprince49-cell/" target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</a>
+              </div>
+            </div>
+          </div>
+        </section>
 
         {/* Narrative Section 1: The Origin & The Drive */}
         <section className="space-y-6 text-sm sm:text-base text-[#CBD5E1] leading-relaxed">

@@ -27,7 +27,7 @@ export const projectsData: Project[] = [
       'Tailwind CSS',
       'Node.js REST Engine'
     ],
-    role: '15-Year-Old Founder & Chief Executive Officer (CEO)',
+    role: 'Founder & Chief Executive Officer (CEO)',
     keyFeatures: [
       {
         title: 'Linky — AI Matchmaking Assistant',
@@ -57,11 +57,11 @@ export const projectsData: Project[] = [
       'Founders prioritize execution speed, complementary work ethics, and mutual trust above all else.',
       'Providing an Android app on Google Play was essential for builders across Africa where mobile is primary.'
     ],
-    currentStatusNote: 'Live on the Google Play Store and Web. Actively matchmaking founders, developers, designers, and students globally.',
+    currentStatusNote: 'Live on the Google Play Store and Web. Actively matchmaking 77+ active founders, developers, designers, and builders globally.',
     liveUrl: 'https://www.linkupbuild.com/',
     landingPageUrl: 'https://www.linkupbuild.com/',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.tana.linkup',
-    repoUrl: 'https://github.com/tanakagaadzikwa'
+    repoUrl: 'https://github.com/tanakaprince49-cell/'
   },
   {
     id: 'nestly',

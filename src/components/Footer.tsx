@@ -40,7 +40,7 @@ export const Footer: React.FC = () => {
             <a href="https://t.me/tanaka_93" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors" title="Telegram">
               <TelegramLogo className="w-8 h-8" />
             </a>
-            <a href="https://www.linkedin.com/in/tanaka-gaadzikwa-linkup/" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors" title="LinkedIn">
+            <a href="https://www.linkedin.com/in/tanaka-gaadzikwa-a7bb1335b/" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors" title="LinkedIn">
               <LinkedInLogo className="w-8 h-8" />
             </a>
             <a href="mailto:tanakaprince49@gmail.com" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors">

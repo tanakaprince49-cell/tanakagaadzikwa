@@ -98,19 +98,19 @@ export const GoogleSearchSimulator: React.FC<GoogleSearchSimulatorProps> = ({ is
   const faqs = [
     {
       q: 'Who is Tanaka Gaadzikwa?',
-      a: 'Tanaka Gaadzikwa (full name Tanaka Prince Gaadzikwa, born November 20, 2010) is a 15-year-old Young entrepreneur and software builder from Harare, Zimbabwe. He is the founder and CEO of LINKUP (an AI-powered co-founder matchmaking platform) and is known in the tech community as the "Startup Cupid" and "The Minister of AI".'
+      a: 'Tanaka Gaadzikwa (full name Tanaka Prince Gaadzikwa, born November 20, 2010) is a 16-year-old Zimbabwean technology entrepreneur, AI product builder, software developer, Scout at LvlUp Ventures, and Founder & CEO of LINKUP and Linky AI. He is widely known as the "Startup Cupid" and "The Minister of AI".'
     },
     {
       q: 'When was Tanaka Gaadzikwa born?',
-      a: 'Tanaka Gaadzikwa was born on November 20, 2010 (age 15 years) in Harare, Zimbabwe.'
+      a: 'Tanaka Gaadzikwa was born on November 20, 2010 (age 16 years). He is a Zimbabwean national currently based in Harare, Zimbabwe.'
     },
     {
       q: 'Why is Tanaka Gaadzikwa called the Startup Cupid?',
-      a: 'He is known as the "Startup Cupid" because he created LINKUP and its AI assistant Linky to match ambitious developers, designers, founders, and students into high-impact startup partnerships through intelligent conversational matchmaking.'
+      a: 'He is known as the "Startup Cupid" because he founded LINKUP and built its AI matchmaking assistant Linky AI to help founders, developers, designers, and ambitious builders discover valuable connections and opportunities.'
     },
     {
       q: 'What is LINKUP founded by Tanaka Gaadzikwa?',
-      a: 'LINKUP is an AI networking and co-founder matchmaking platform available on Google Play and the web, helping founders meet complementary partners to build technology ventures together.'
+      a: 'LINKUP (linkupbuild.com) is an AI-powered networking and matchmaking platform launched on Google Play and the web, connecting a community of 77+ active founders and builders.'
     }
   ];
 
@@ -118,8 +118,8 @@ export const GoogleSearchSimulator: React.FC<GoogleSearchSimulatorProps> = ({ is
     {
       publisher: 'TechAfrica News',
       time: '2 hours ago',
-      title: 'How 15-Year-Old Founder Tanaka Gaadzikwa is Redefining African Tech with LINKUP',
-      snippet: 'Operating out of Harare, Zimbabwe, young entrepreneur Tanaka Gaadzikwa is connecting developers and founders globally through AI matchmaking...'
+      title: 'How 16-Year-Old Founder Tanaka Gaadzikwa is Redefining Emerging-Market Tech with LINKUP',
+      snippet: 'Based in Harare, Zimbabwe, technology entrepreneur Tanaka Gaadzikwa is connecting founders, developers, and designers globally through Linky AI...'
     },
     {
       publisher: 'Startup Herald',
@@ -647,7 +647,7 @@ export const GoogleSearchSimulator: React.FC<GoogleSearchSimulatorProps> = ({ is
                       </a>
 
                       <p className="text-sm text-[#bdc1c6] leading-relaxed">
-                        Official personal website of <strong className="text-white">Tanaka Gaadzikwa</strong> (born November 20, 2010), 15-year-old Young entrepreneur, tech founder &amp; CEO of <strong className="text-white">LINKUP</strong> based in Harare, Zimbabwe. Widely known as the &ldquo;Startup Cupid&rdquo; and &ldquo;The Minister of AI&rdquo;.
+                        Official website of <strong className="text-white">Tanaka Gaadzikwa</strong> (born November 20, 2010), Zimbabwean technology entrepreneur, AI product builder, software developer, Scout at LvlUp Ventures, and Founder &amp; CEO of <strong className="text-white">LINKUP</strong> and <strong className="text-white">Linky AI</strong>, based in Harare, Zimbabwe. Known as &ldquo;Startup Cupid&rdquo; and &ldquo;The Minister of AI&rdquo;.
                       </p>
 
                       {/* Google Sitelinks Grid */}
@@ -820,45 +820,60 @@ export const GoogleSearchSimulator: React.FC<GoogleSearchSimulatorProps> = ({ is
                         </button>
                       </div>
                       
-                      {/* EXACTLY "Young entrepreneur" */}
+                      {/* Role subtitle */}
                       <div className="text-sm text-[#8ab4f8] font-medium">
-                        Young entrepreneur
+                        Technology entrepreneur &amp; AI product builder
                       </div>
 
                       <p className="text-xs text-[#bdc1c6] leading-relaxed pt-1.5">
-                        Tanaka Gaadzikwa (born November 20, 2010) is a Zimbabwean young entrepreneur, software builder, and founder/CEO of LINKUP. Widely recognized in the tech community as the &ldquo;Startup Cupid&rdquo; and &ldquo;The Minister of AI&rdquo;.
+                        Tanaka Gaadzikwa is a Zimbabwean technology entrepreneur, software developer, and AI builder, best known for founding LINKUP and developing Linky AI to connect ambitious founders and builders worldwide.
                       </p>
                     </div>
 
                     {/* Knowledge Graph Attributes Table */}
                     <div className="space-y-2.5 text-xs">
-                      <div className="flex justify-between py-1 border-b border-[#3c4043]/60">
-                        <span className="text-[#9aa0a6]">Full name:</span>
+                      <div className="flex justify-between gap-3 py-1 border-b border-[#3c4043]/60">
+                        <span className="text-[#9aa0a6] shrink-0">Full name:</span>
                         <span className="text-white font-medium text-right">Tanaka Prince Gaadzikwa</span>
                       </div>
 
-                      <div className="flex justify-between py-1 border-b border-[#3c4043]/60">
-                        <span className="text-[#9aa0a6]">Born:</span>
-                        <span className="text-white font-medium text-right">November 20, 2010 (age 15 years), Harare, Zimbabwe</span>
+                      <div className="flex justify-between gap-3 py-1 border-b border-[#3c4043]/60">
+                        <span className="text-[#9aa0a6] shrink-0">Born:</span>
+                        <span className="text-white font-medium text-right">November 20, 2010 (age 16 years)</span>
                       </div>
 
-                      <div className="flex justify-between py-1 border-b border-[#3c4043]/60">
-                        <span className="text-[#9aa0a6]">Nationality:</span>
-                        <span className="text-white">Zimbabwean</span>
+                      <div className="flex justify-between gap-3 py-1 border-b border-[#3c4043]/60">
+                        <span className="text-[#9aa0a6] shrink-0">Nationality:</span>
+                        <span className="text-white text-right">Zimbabwean</span>
                       </div>
 
-                      <div className="flex justify-between py-1 border-b border-[#3c4043]/60">
-                        <span className="text-[#9aa0a6]">Known for:</span>
-                        <span className="text-white">Startup Cupid, The Minister of AI</span>
+                      <div className="flex justify-between gap-3 py-1 border-b border-[#3c4043]/60">
+                        <span className="text-[#9aa0a6] shrink-0">Based in:</span>
+                        <span className="text-white text-right">Harare, Zimbabwe</span>
                       </div>
 
-                      <div className="flex justify-between py-1 border-b border-[#3c4043]/60">
-                        <span className="text-[#9aa0a6]">Organization:</span>
-                        <span className="text-white">LINKUP (Founder &amp; CEO)</span>
+                      <div className="flex justify-between gap-3 py-1 border-b border-[#3c4043]/60">
+                        <span className="text-[#9aa0a6] shrink-0">Education:</span>
+                        <span className="text-white text-right">Secondary education in Zimbabwe</span>
                       </div>
 
-                      <div className="flex justify-between py-1 border-b border-[#3c4043]/60">
-                        <span className="text-[#9aa0a6]">Official Source:</span>
+                      <div className="flex justify-between gap-3 py-1 border-b border-[#3c4043]/60">
+                        <span className="text-[#9aa0a6] shrink-0">Languages:</span>
+                        <span className="text-white text-right">English, Shona</span>
+                      </div>
+
+                      <div className="flex justify-between gap-3 py-1 border-b border-[#3c4043]/60">
+                        <span className="text-[#9aa0a6] shrink-0">Known for:</span>
+                        <span className="text-white text-right">Startup Cupid, The Minister of AI</span>
+                      </div>
+
+                      <div className="flex justify-between gap-3 py-1 border-b border-[#3c4043]/60">
+                        <span className="text-[#9aa0a6] shrink-0">Organizations:</span>
+                        <span className="text-white text-right">LINKUP, Linky AI, LvlUp Ventures</span>
+                      </div>
+
+                      <div className="flex justify-between gap-3 py-1 border-b border-[#3c4043]/60">
+                        <span className="text-[#9aa0a6] shrink-0">Official Source:</span>
                         <a href="https://tanakagaadzikwa.com" target="_blank" rel="noopener noreferrer" className="text-[#8ab4f8] underline">
                           tanakagaadzikwa.com
                         </a>
@@ -870,7 +885,7 @@ export const GoogleSearchSimulator: React.FC<GoogleSearchSimulatorProps> = ({ is
                       <div className="text-[11px] font-semibold text-[#9aa0a6] uppercase tracking-wider">
                         Profiles
                       </div>
-                      <div className="grid grid-cols-3 gap-2">
+                      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                         <a 
                           href="https://play.google.com/store/apps/details?id=com.tana.linkup" 
                           target="_blank" 
@@ -882,13 +897,23 @@ export const GoogleSearchSimulator: React.FC<GoogleSearchSimulatorProps> = ({ is
                         </a>
 
                         <a 
-                          href="https://www.linkedin.com/in/tanaka-gaadzikwa-linkup/" 
+                          href="https://www.linkedin.com/in/tanaka-gaadzikwa-a7bb1335b/" 
                           target="_blank" 
                           rel="noopener noreferrer" 
                           className="p-2 rounded-xl bg-[#202124] hover:bg-[#303134] border border-[#3c4043] flex flex-col items-center justify-center gap-1 text-center transition-colors group cursor-pointer"
                         >
                           <LinkedInLogo className="w-4 h-4 text-white" />
                           <span className="text-[10px] text-[#bdc1c6] group-hover:text-white">LinkedIn</span>
+                        </a>
+
+                        <a 
+                          href="https://github.com/tanakaprince49-cell/" 
+                          target="_blank" 
+                          rel="noopener noreferrer" 
+                          className="p-2 rounded-xl bg-[#202124] hover:bg-[#303134] border border-[#3c4043] flex flex-col items-center justify-center gap-1 text-center transition-colors group cursor-pointer"
+                        >
+                          <div className="w-4 h-4 rounded-full bg-white text-[#202124] font-bold text-[8px] flex items-center justify-center">GH</div>
+                          <span className="text-[10px] text-[#bdc1c6] group-hover:text-white">GitHub</span>
                         </a>
 
                         <a 
