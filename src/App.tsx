@@ -1,5 +1,7 @@
 import React, { useState, useEffect } from 'react';
+import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
+import { GoogleSearchSimulator } from './components/GoogleSearchSimulator';
 import { HomePage } from './pages/HomePage';
 import { BlogsPage } from './pages/BlogsPage';
 import { AboutPage } from './pages/AboutPage';
@@ -29,6 +31,7 @@ export default function App() {
   const [currentPath, setCurrentPath] = useState<string>(() => {
     return window.location.pathname.toLowerCase();
   });
+  const [isSearchSimulatorOpen, setIsSearchSimulatorOpen] = useState(false);
 
   useEffect(() => {
     const handlePopState = () => {
@@ -83,12 +86,33 @@ export default function App() {
   const isPressRoute = currentPath === '/press';
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#0B1120] text-white font-sans selection:bg-[#38BDF8]/30 selection:text-white">
+    <div
+      className={`min-h-screen flex flex-col font-sans selection:bg-sky-300/30 selection:text-white relative ${
+        isBlogsRoute ? 'bg-white text-zinc-900' : 'soft-blue-canvas text-slate-100'
+      }`}
+    >
+      {/* Subtle Atmospheric Light Orbs behind Liquid Glass (non-blogs routes) */}
+      {!isBlogsRoute && (
+        <div className="pointer-events-none fixed inset-0 overflow-hidden z-0" aria-hidden="true">
+          <div className="absolute -top-36 left-1/4 w-[520px] h-[520px] rounded-full bg-sky-300/[0.09] blur-[120px]" />
+          <div className="absolute top-1/3 -right-24 w-[440px] h-[440px] rounded-full bg-blue-400/[0.08] blur-[120px]" />
+          <div className="absolute bottom-0 left-1/3 w-[480px] h-[480px] rounded-full bg-sky-200/[0.05] blur-[130px]" />
+        </div>
+      )}
+
+      {/* Persistent 3-Zone Liquid Glass Navigation Bar (hidden on dedicated Blogs editorial reader) */}
+      {!isBlogsRoute && (
+        <Navbar
+          currentPath={currentPath}
+          onOpenSearchSimulator={() => setIsSearchSimulatorOpen(true)}
+        />
+      )}
+
       {/* Route Switcher */}
-      <main className="flex-1 w-full">
+      <main className="relative z-10 flex-1 w-full">
         {isBlogsRoute ? (
-          <BlogsPage 
-            onNavigateHome={() => navigateTo('/')} 
+          <BlogsPage
+            onNavigateHome={() => navigateTo('/')}
             initialPostSlug={currentPath.startsWith('/blogs/') ? decodeURIComponent(currentPath.replace('/blogs/', '')) : undefined}
           />
         ) : isAboutRoute ? (
@@ -116,12 +140,21 @@ export default function App() {
         ) : isPressRoute ? (
           <PressKitPage />
         ) : (
-          <HomePage onNavigateToBlogs={() => navigateTo('/blogs')} />
+          <HomePage
+            onNavigateToBlogs={() => navigateTo('/blogs')}
+            onOpenSearchSimulator={() => setIsSearchSimulatorOpen(true)}
+          />
         )}
       </main>
 
-      {/* Minimalist Luxury Footer - hidden on blogs page */}
+      {/* Soft Blue Liquid Glass Footer - hidden on blogs page */}
       {!isBlogsRoute && <Footer />}
+
+      {/* Secret Google Search Simulator Modal */}
+      <GoogleSearchSimulator
+        isOpen={isSearchSimulatorOpen}
+        onClose={() => setIsSearchSimulatorOpen(false)}
+      />
 
       {/* Vercel Tracking & Insights */}
       {isMounted && (

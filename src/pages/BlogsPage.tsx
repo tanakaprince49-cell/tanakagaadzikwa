@@ -306,19 +306,19 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onNavigateHome, initialPos
   };
 
   return (
-    <div className="min-h-screen w-full bg-white text-zinc-900 flex flex-col font-sans selection:bg-zinc-200">
+    <div className="min-h-screen w-full bg-gradient-to-br from-[#eef6ff] via-[#f8fbff] to-[#e5f0ff] text-slate-900 flex flex-col font-sans selection:bg-sky-200">
       
-      {/* Top White Navigation Bar */}
-      <header className="sticky top-0 z-30 w-full bg-white/95 backdrop-blur-md border-b border-zinc-200 px-3 sm:px-6 lg:px-12 py-2.5 sm:py-3.5 shadow-2xs">
+      {/* Top Frosted Soft-Blue Glass Navigation Bar */}
+      <header className="sticky top-0 z-30 w-full bg-white/70 backdrop-blur-2xl border-b border-sky-200/60 px-3 sm:px-6 lg:px-12 py-2.5 sm:py-3.5 shadow-[0_8px_30px_rgba(14,116,144,0.06)]">
         <div className="max-w-5xl mx-auto flex items-center justify-between gap-2 sm:gap-4">
           
           <button
             onClick={onNavigateHome}
-            className="flex items-center gap-1.5 sm:gap-2 font-serif text-[11px] sm:text-xs tracking-[0.15em] sm:tracking-[0.2em] uppercase text-zinc-600 hover:text-black transition-colors cursor-pointer group shrink-0"
+            className="flex items-center gap-1.5 sm:gap-2 font-display text-xs sm:text-sm font-semibold tracking-tight text-slate-700 hover:text-sky-700 transition-colors cursor-pointer group shrink-0"
           >
-            <ArrowLeft className="w-3.5 h-3.5 sm:w-4 sm:h-4 group-hover:-translate-x-1 transition-transform" />
+            <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform text-sky-600" />
             <span className="hidden sm:inline whitespace-nowrap">Tanaka Gaadzikwa</span>
-            <span className="sm:hidden font-semibold whitespace-nowrap">Tanaka G.</span>
+            <span className="sm:hidden whitespace-nowrap">Back</span>
           </button>
 
           <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
@@ -398,33 +398,33 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onNavigateHome, initialPos
 
             <button
               onClick={handleOpenWrite}
-              className="px-2.5 sm:px-4 py-1.5 sm:py-2 bg-zinc-900 hover:bg-black text-white text-[11px] sm:text-xs font-serif sm:tracking-[0.15em] uppercase rounded-xl flex items-center gap-1.5 cursor-pointer shadow-2xs transition-all whitespace-nowrap shrink-0"
+              className="px-3.5 sm:px-4 py-1.5 sm:py-2 bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white text-xs font-semibold rounded-xl flex items-center gap-1.5 cursor-pointer shadow-sm shadow-sky-500/20 transition-all whitespace-nowrap shrink-0"
             >
               <Edit3 className="w-3.5 h-3.5 shrink-0" />
               <span className="hidden sm:inline">Write a Blog</span>
-              <span className="sm:hidden font-sans font-semibold">Write</span>
+              <span className="sm:hidden">Write</span>
             </button>
           </div>
 
         </div>
       </header>
 
-      {/* Hero Section - Clean Responsive White */}
-      <section className="relative w-full py-8 sm:py-14 border-b border-zinc-200 bg-zinc-50/70 px-4 sm:px-8">
-        <div className="mx-auto max-w-4xl text-center space-y-2.5">
-          <h1 className="font-serif text-2xl sm:text-4xl lg:text-5xl font-semibold text-zinc-900 tracking-tight">
+      {/* Hero Section - Frosted Soft Blue Glass */}
+      <section className="relative w-full py-10 sm:py-14 border-b border-sky-200/60 bg-white/45 backdrop-blur-xl px-4 sm:px-8">
+        <div className="mx-auto max-w-4xl text-center space-y-3">
+          <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight">
             Blogs &amp; Stories
           </h1>
-          <p className="text-xs sm:text-sm md:text-base text-zinc-600 max-w-lg mx-auto leading-relaxed px-2">
-            Publish stories, custom categories, and personal perspectives. Articles and author profiles are structured for rapid indexing on Google and Google News.
+          <p className="text-sm sm:text-base text-slate-600 max-w-xl mx-auto leading-relaxed px-2">
+            Essays on artificial intelligence, software engineering, and startup building — structured for rapid indexing on Google and Google News.
           </p>
 
-          <div className="pt-1.5">
+          <div className="pt-2">
             <button
               onClick={handleOpenWrite}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-zinc-900 hover:bg-black text-white transition-all text-xs font-semibold uppercase tracking-wider cursor-pointer shadow-sm active:scale-95"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white transition-all text-xs sm:text-sm font-semibold cursor-pointer shadow-md shadow-sky-500/25 active:scale-95"
             >
-              <Edit3 className="w-3.5 h-3.5" />
+              <Edit3 className="w-4 h-4" />
               <span>Write a Story</span>
             </button>
           </div>
@@ -633,7 +633,7 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onNavigateHome, initialPos
                   itemScope
                   itemType="https://schema.org/NewsArticle"
                   onClick={() => openStory(blog)}
-                  className="bg-white border border-zinc-200 hover:border-zinc-400 rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between cursor-pointer group shadow-sm hover:shadow-md relative"
+                  className="bg-white/75 backdrop-blur-xl border border-sky-200/70 hover:border-sky-400/80 rounded-2xl overflow-hidden transition-all duration-200 flex flex-col justify-between cursor-pointer group shadow-[0_12px_32px_-12px_rgba(14,116,144,0.12)] hover:shadow-[0_18px_40px_-10px_rgba(56,189,248,0.22)] relative"
                 >
                   {blog.imageUrl && (
                     <div className="aspect-[16/9] w-full overflow-hidden bg-zinc-100 relative">

@@ -54,9 +54,10 @@ type HeadlineSection =
 
 interface HomePageProps {
   onNavigateToBlogs?: () => void;
+  onOpenSearchSimulator?: () => void;
 }
 
-export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
+export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs, onOpenSearchSimulator }) => {
   const linkup = projectsData.find((p) => p.id === 'linkup') || projectsData[0];
 
   // Home page title, canonical, OG tags and the Person/FAQ/Organization entity graph
@@ -199,7 +200,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
         <Hero
           onScrollDown={() => selectHeadline('about')}
           onNavigate={handleHeroNavigate}
-          onOpenSearchSimulator={() => setIsSearchSimulatorOpen(true)}
+          onOpenSearchSimulator={() => (onOpenSearchSimulator ? onOpenSearchSimulator() : setIsSearchSimulatorOpen(true))}
           onNavigateToBlogs={onNavigateToBlogs}
         />
       )}
@@ -278,7 +279,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
               </div>
 
               <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
-                <strong className="text-white">Tanaka Gaadzikwa</strong> is a Zimbabwean technology entrepreneur, AI builder, full-stack software developer, and founder &amp; CEO of <a href="/linkup" className="text-white hover:text-sky-300 underline decoration-white/30 font-semibold">LINKUP</a>, based in Harare, Zimbabwe. Best known for founding LINKUP and developing <a href="/linky-ai" className="text-white hover:text-sky-300 underline decoration-white/30 font-semibold">Linky AI</a> to connect founders, developers, and builders worldwide, he builds AI agents, AI automation, and modern web and mobile apps with TypeScript, React, React Native, Node.js, Firebase, LLMs, and Google Gemini AI. He is widely known as the <strong className="text-sky-300">Startup Cupid</strong> and <strong className="text-sky-300">The Minister of AI</strong>.
+                <strong className="text-white">Tanaka Gaadzikwa</strong> is a Zimbabwean entrepreneur and businessman, AI product builder, and Founder &amp; CEO of <a href="/linkup" className="text-white hover:text-sky-300 underline decoration-white/30 font-semibold">LINKUP</a>, based in Harare, Zimbabwe. Best known for founding LINKUP and developing <a href="/linky-ai" className="text-white hover:text-sky-300 underline decoration-white/30 font-semibold">Linky AI</a> to connect founders, developers, and builders worldwide, he leads AI-powered startup platforms, AI agents, and AI automation products built with TypeScript, React, React Native, Node.js, Firebase, LLMs, and Google Gemini AI. He is widely known as the <strong className="text-sky-300">Startup Cupid</strong> and <strong className="text-sky-300">The Minister of AI</strong>.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
@@ -289,8 +290,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
                 </div>
                 <div className="p-4 rounded-2xl bg-[#0F172A]/80 border border-[#1E293B] space-y-1">
                   <div className="text-zinc-400 font-mono text-[10px] uppercase tracking-wider">Roles &amp; Affiliations</div>
-                  <div className="text-white font-medium">Founder &amp; CEO of LINKUP · Founder of Linky AI</div>
-                  <div className="text-zinc-400 text-[11px]">AI Product Builder · Software Developer · Scout at LvlUp Ventures</div>
+                  <div className="text-white font-medium">Entrepreneur and Businessman · Founder &amp; CEO of LINKUP</div>
+                  <div className="text-zinc-400 text-[11px]">Founder of Linky AI · AI Product Builder · Scout at LvlUp Ventures</div>
                 </div>
                 <div className="p-4 rounded-2xl bg-[#0F172A]/80 border border-[#1E293B] space-y-1">
                   <div className="text-zinc-400 font-mono text-[10px] uppercase tracking-wider">Education &amp; Languages</div>
@@ -378,10 +379,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
                 01. About Tanaka Gaadzikwa
               </span>
               <h1 className="font-serif text-3xl sm:text-5xl font-normal text-white tracking-tight leading-tight">
-                Technology Entrepreneur · AI Product Builder · Software Developer
+                Entrepreneur and Businessman · Founder &amp; CEO of LINKUP
               </h1>
               <p className="text-sm sm:text-base text-zinc-300 max-w-2xl mx-auto leading-relaxed">
-                Founder &amp; CEO of LINKUP, Founder of Linky AI, and Scout at LvlUp Ventures — building products and opportunities from Harare, Zimbabwe.
+                Technology entrepreneur, AI product builder, Founder of Linky AI, and Scout at LvlUp Ventures — building ventures and opportunities from Harare, Zimbabwe.
               </p>
             </header>
 
@@ -389,7 +390,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
             <div className="liquid-glass-card rounded-3xl p-8 sm:p-12 space-y-8 border-[#1E293B]/80 shadow-2xl shadow-[#060A17]">
               <div className="space-y-6 text-zinc-200 leading-relaxed text-base">
                 <p>
-                  <strong className="text-white">Tanaka Gaadzikwa</strong> (Tanaka Prince Gaadzikwa, born November 20, 2010) is a Zimbabwean technology entrepreneur, AI product builder, software developer, and founder &amp; CEO of <strong className="text-white">LINKUP</strong>, currently based in Harare, Zimbabwe. He is widely known as the <strong className="text-sky-300">Startup Cupid</strong> and <strong className="text-sky-300">The Minister of AI</strong>.
+                  <strong className="text-white">Tanaka Gaadzikwa</strong> (Tanaka Prince Gaadzikwa, born November 20, 2010) is a Zimbabwean entrepreneur and businessman, AI product builder, and Founder &amp; CEO of <strong className="text-white">LINKUP</strong>, currently based in Harare, Zimbabwe. He is widely known as the <strong className="text-sky-300">Startup Cupid</strong> and <strong className="text-sky-300">The Minister of AI</strong>.
                 </p>
                 <p>
                   He founded <strong className="text-white">LINKUP</strong> independently as an AI-powered networking platform designed to connect founders, developers, designers, and ambitious builders through intelligent matchmaking. Its AI matchmaking assistant, <strong className="text-white">Linky AI</strong>, helps users discover valuable people, collaborators, and opportunities.
@@ -436,7 +437,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToBlogs }) => {
                   <div className="p-3.5 rounded-xl bg-[#0F172A]/80 border border-[#1E293B] sm:col-span-2 flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-3">
                     <span className="text-zinc-400 shrink-0">Roles &amp; Associated Entities</span>
                     <span className="text-white font-medium sm:text-right">
-                      Founder &amp; CEO of LINKUP · Founder of Linky AI · AI Product Builder · Software Developer · Technology Entrepreneur · Scout at LvlUp Ventures
+                      Entrepreneur and Businessman · Founder &amp; CEO of LINKUP · Founder of Linky AI · Technology Entrepreneur · AI Product Builder · Scout at LvlUp Ventures
                     </span>
                   </div>
                 </div>

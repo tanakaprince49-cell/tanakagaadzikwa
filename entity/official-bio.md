@@ -11,13 +11,13 @@ no panel. Same words, everywhere.
 
 ## The one-line descriptor (use for bios, bylines, author cards)
 
-> Tanaka Gaadzikwa is a Zimbabwean entrepreneur and the founder and CEO of LINKUP.
+> Tanaka Gaadzikwa is a Zimbabwean entrepreneur and businessman, and the founder and CEO of LINKUP.
 
 ---
 
 ## 25 words
 
-> Tanaka Gaadzikwa is a Zimbabwean entrepreneur and software builder. He is the
+> Tanaka Gaadzikwa is a Zimbabwean entrepreneur and businessman. He is the
 > founder and CEO of LINKUP, an AI-powered networking and co-founder matchmaking
 > platform.
 
@@ -71,7 +71,7 @@ no panel. Same words, everywhere.
 | Nationality | Zimbabwean |
 | Based in | Harare, Zimbabwe |
 | Education | Pursuing secondary education in Zimbabwe (school name private) |
-| Roles & Affiliations | Founder & CEO of LINKUP; Founder of Linky AI; AI Product Builder; Software Developer; Technology Entrepreneur; Scout at LvlUp Ventures |
+| Roles & Affiliations | Entrepreneur and Businessman; Founder & CEO of LINKUP; Founder of Linky AI; Technology Entrepreneur; AI Product Builder; Scout at LvlUp Ventures |
 | Also known as | Startup Cupid; The Minister of AI |
 | Associated Entities | LINKUP; Linky AI; LvlUp Ventures |
 | Company site | https://linkupbuild.com |

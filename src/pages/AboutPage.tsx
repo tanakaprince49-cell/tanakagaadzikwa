@@ -25,7 +25,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenContact }) => {
           </h1>
 
           <p className="text-lg text-[#94A3B8] leading-relaxed max-w-2xl">
-            Zimbabwean technology entrepreneur, AI product builder, software developer, Founder &amp; CEO of LINKUP, Founder of Linky AI, and Scout at LvlUp Ventures — based in Harare, Zimbabwe.
+            Zimbabwean entrepreneur and businessman, Founder &amp; CEO of LINKUP, Founder of Linky AI, AI product builder, and Scout at LvlUp Ventures — based in Harare, Zimbabwe.
           </p>
         </header>
 
@@ -51,7 +51,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenContact }) => {
             </div>
             <div className="p-3.5 rounded-xl bg-[#0B1120] border border-[#1E273A]">
               <span className="text-[#64748B] block">Roles &amp; Affiliations</span>
-              <span className="text-white font-medium">Founder &amp; CEO of LINKUP · Founder of Linky AI · AI Product Builder · Software Developer · Technology Entrepreneur · Scout at LvlUp Ventures</span>
+              <span className="text-white font-medium">Entrepreneur and Businessman · Founder &amp; CEO of LINKUP · Founder of Linky AI · Technology Entrepreneur · AI Product Builder · Scout at LvlUp Ventures</span>
             </div>
             <div className="p-3.5 rounded-xl bg-[#0B1120] border border-[#1E273A]">
               <span className="text-[#64748B] block">Education &amp; Languages</span>

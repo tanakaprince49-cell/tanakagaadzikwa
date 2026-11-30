@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { projectsData } from '../data/projectsData';
 import { Project } from '../types';
-import { ExternalLink } from 'lucide-react';
+import { ExternalLink, ArrowRight } from 'lucide-react';
 import { setProjectsSeo } from '../utils/seo';
 
 interface ProjectsPageProps {
@@ -17,25 +17,30 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = () => {
   const linkup = projectsData.find((p) => p.id === 'linkup') || projectsData[0];
 
   return (
-    <div className="w-full py-12 lg:py-20">
-      <div className="mx-auto max-w-4xl px-6 lg:px-8 space-y-12">
-        
+    <div className="w-full py-10 sm:py-16">
+      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-10">
         {/* Page Header */}
-        <div className="space-y-3 pb-8 border-b border-[#1E273A]">
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight" style={{ textWrap: 'balance' }}>
+        <header className="liquid-glass-card rounded-3xl p-7 sm:p-10 space-y-3">
+          <p className="text-xs font-medium tracking-wide text-sky-300">
+            Software &amp; AI Engineering
+          </p>
+          <h1
+            className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight"
+            style={{ textWrap: 'balance' }}
+          >
             Projects
           </h1>
-          <p className="text-base text-[#94A3B8] leading-relaxed max-w-2xl">
-            Software built to solve real-world friction.
+          <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-2xl">
+            Full-stack software, AI agents, and products engineered to solve real-world friction.
           </p>
-        </div>
+        </header>
 
         {/* LINKUP Showcase Card */}
-        <div className="rounded-2xl border border-[#1E273A] bg-[#0E121B] p-6 sm:p-8 space-y-6">
+        <article className="liquid-glass-card rounded-3xl p-7 sm:p-10 space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
-            <div className="space-y-2">
-              <span className="text-xs font-semibold text-[#38BDF8]">{linkup.category}</span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+            <div className="space-y-1.5">
+              <span className="text-xs font-medium text-sky-300">{linkup.category}</span>
+              <h2 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight">
                 {linkup.title}
               </h2>
             </div>
@@ -45,7 +50,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = () => {
                 href={linkup.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-[#090A0F] bg-white hover:bg-[#E2E8F0] rounded-lg transition-colors shrink-0"
+                className="liquid-glass-button inline-flex items-center gap-1.5 px-4 py-2.5 text-xs sm:text-sm rounded-xl shrink-0"
               >
                 <span>Visit Live App</span>
                 <ExternalLink className="w-3.5 h-3.5" />
@@ -53,50 +58,82 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = () => {
             )}
           </div>
 
-          <p className="text-sm sm:text-base text-[#CBD5E1] leading-relaxed">
+          <p className="text-[15px] sm:text-base text-slate-200/90 leading-relaxed">
             {linkup.summary}
           </p>
 
-          <p className="text-sm text-[#94A3B8] leading-relaxed">
+          <p className="text-sm text-slate-300 leading-relaxed">
             {linkup.solution}
           </p>
 
-          {/* Tech stack & dedicated pages */}
-          <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-[#1C2436] text-xs text-[#64748B]">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="text-[#94A3B8] font-mono">Stack:</span>
+          <div className="flex flex-wrap items-center justify-between gap-4 pt-5 border-t border-sky-200/15 text-xs sm:text-sm">
+            <div className="flex flex-wrap items-center gap-2 text-slate-300">
+              <span className="text-slate-400 font-mono text-xs">Stack:</span>
               {linkup.techStack.map((tech, idx) => (
                 <React.Fragment key={tech}>
-                  <span className="text-[#CBD5E1] font-mono">{tech}</span>
-                  {idx < linkup.techStack.length - 1 && <span aria-hidden="true">·</span>}
+                  <span className="font-mono text-xs text-sky-100">{tech}</span>
+                  {idx < linkup.techStack.length - 1 && <span aria-hidden="true" className="text-slate-500">·</span>}
                 </React.Fragment>
               ))}
             </div>
-            <a href="/linkup" className="text-[#38BDF8] hover:underline font-medium">
-              Dedicated LINKUP Page →
+            <a href="/linkup" className="inline-flex items-center gap-1 text-sky-200 hover:text-white font-medium transition-colors">
+              <span>Dedicated LINKUP Page</span>
+              <ArrowRight className="w-4 h-4" />
             </a>
           </div>
-        </div>
+        </article>
 
         {/* Linky AI Showcase Card */}
-        <div className="rounded-2xl border border-[#1E273A] bg-[#0E121B] p-6 sm:p-8 space-y-4">
+        <article className="liquid-glass-card rounded-3xl p-7 sm:p-10 space-y-5">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="space-y-1">
-              <span className="text-xs font-semibold text-[#38BDF8]">Conversational AI Matchmaking Engine</span>
-              <h2 className="text-2xl font-bold text-white tracking-tight">Linky AI</h2>
+              <span className="text-xs font-medium text-sky-300">Conversational AI Matchmaking Engine</span>
+              <h2 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight">Linky AI</h2>
             </div>
             <a
               href="/linky-ai"
-              className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#141B2D] hover:bg-[#1E293B] border border-[#2A3752] rounded-lg transition-colors shrink-0"
+              className="liquid-glass inline-flex items-center gap-1.5 px-4 py-2.5 text-xs sm:text-sm font-medium text-white hover:text-sky-100 rounded-xl shrink-0"
             >
               <span>Explore Linky AI</span>
+              <ArrowRight className="w-4 h-4" />
             </a>
           </div>
-          <p className="text-sm text-[#CBD5E1] leading-relaxed">
+          <p className="text-[15px] text-slate-200/90 leading-relaxed">
             Built by Tanaka Gaadzikwa, Linky AI uses natural language processing, Large Language Models, and AI agent workflows to connect startup founders, full-stack developers, and product designers on LINKUP.
           </p>
-        </div>
+        </article>
 
+        {/* Open Source & Writing Card */}
+        <article className="liquid-glass-subtle rounded-3xl p-7 sm:p-10 grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="space-y-3">
+            <span className="text-xs font-medium text-sky-300">Open Publishing</span>
+            <h2 className="font-display text-xl font-bold text-white">Community Blogs &amp; News Platform</h2>
+            <p className="text-sm text-slate-300 leading-relaxed">
+              Full-stack essay publishing built with Firebase Firestore, Google Auth, custom cover cropping, and automated Schema.org &amp; Google News sitemaps.
+            </p>
+            <a href="/blogs" className="inline-flex items-center gap-1 text-sm font-medium text-sky-200 hover:text-white">
+              <span>Read Blogs</span>
+              <ArrowRight className="w-4 h-4" />
+            </a>
+          </div>
+
+          <div className="space-y-3 md:border-l md:border-sky-200/15 md:pl-8">
+            <span className="text-xs font-medium text-sky-300">Open Source</span>
+            <h2 className="font-display text-xl font-bold text-white">GitHub Repositories</h2>
+            <p className="text-sm text-slate-300 leading-relaxed">
+              Experimental AI agents, automation workflows, TypeScript full-stack apps, and developer tooling published openly on GitHub.
+            </p>
+            <a
+              href="https://github.com/tanakaprince49-cell/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-sm font-medium text-sky-200 hover:text-white"
+            >
+              <span>View GitHub Profile</span>
+              <ExternalLink className="w-3.5 h-3.5" />
+            </a>
+          </div>
+        </article>
       </div>
     </div>
   );

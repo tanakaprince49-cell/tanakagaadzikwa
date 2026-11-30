@@ -43,7 +43,7 @@ LAST|P2003|"talala2694"
 LAST|P6634|"tanaka-gaadzikwa-a7bb1335b"
 LAST|P169|PASTE_LINKUP_QID
 LAST|Llabels|en|Tanaka Gaadzikwa
-LAST|Ldescriptions|en|Zimbabwean technology entrepreneur, AI product builder, software developer, founder and CEO of LINKUP
+LAST|Ldescriptions|en|Zimbabwean entrepreneur and businessman, founder and CEO of LINKUP
 LAST|Laliases|en|Tanaka Prince Gaadzikwa
 
 # -----------------------------------------------------------------------------

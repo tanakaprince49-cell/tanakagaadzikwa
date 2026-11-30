@@ -98,7 +98,7 @@ export const GoogleSearchSimulator: React.FC<GoogleSearchSimulatorProps> = ({ is
   const faqs = [
     {
       q: 'Who is Tanaka Gaadzikwa?',
-      a: 'Tanaka Gaadzikwa (full name Tanaka Prince Gaadzikwa, born November 20, 2010) is a 16-year-old Zimbabwean technology entrepreneur, AI product builder, software developer, Scout at LvlUp Ventures, and Founder & CEO of LINKUP and Linky AI. He is widely known as the "Startup Cupid" and "The Minister of AI".'
+      a: 'Tanaka Gaadzikwa (full name Tanaka Prince Gaadzikwa, born November 20, 2010) is a 16-year-old Zimbabwean entrepreneur and businessman, Founder & CEO of LINKUP and Linky AI, AI product builder, and Scout at LvlUp Ventures. He is widely known as the "Startup Cupid" and "The Minister of AI".'
     },
     {
       q: 'When was Tanaka Gaadzikwa born?',
@@ -647,7 +647,7 @@ export const GoogleSearchSimulator: React.FC<GoogleSearchSimulatorProps> = ({ is
                       </a>
 
                       <p className="text-sm text-[#bdc1c6] leading-relaxed">
-                        Official website of <strong className="text-white">Tanaka Gaadzikwa</strong> (born November 20, 2010), Zimbabwean technology entrepreneur, AI product builder, software developer, Scout at LvlUp Ventures, and Founder &amp; CEO of <strong className="text-white">LINKUP</strong> and <strong className="text-white">Linky AI</strong>, based in Harare, Zimbabwe. Known as &ldquo;Startup Cupid&rdquo; and &ldquo;The Minister of AI&rdquo;.
+                        Official website of <strong className="text-white">Tanaka Gaadzikwa</strong> (born November 20, 2010), Zimbabwean entrepreneur and businessman, AI product builder, Scout at LvlUp Ventures, and Founder &amp; CEO of <strong className="text-white">LINKUP</strong> and <strong className="text-white">Linky AI</strong>, based in Harare, Zimbabwe. Known as &ldquo;Startup Cupid&rdquo; and &ldquo;The Minister of AI&rdquo;.
                       </p>
 
                       {/* Google Sitelinks Grid */}
@@ -822,11 +822,11 @@ export const GoogleSearchSimulator: React.FC<GoogleSearchSimulatorProps> = ({ is
                       
                       {/* Role subtitle */}
                       <div className="text-sm text-[#8ab4f8] font-medium">
-                        Technology entrepreneur &amp; AI product builder
+                        Entrepreneur and businessman
                       </div>
 
                       <p className="text-xs text-[#bdc1c6] leading-relaxed pt-1.5">
-                        Tanaka Gaadzikwa is a Zimbabwean technology entrepreneur, software developer, and AI builder, best known for founding LINKUP and developing Linky AI to connect ambitious founders and builders worldwide.
+                        Tanaka Gaadzikwa is a Zimbabwean entrepreneur and businessman, best known for founding LINKUP and developing Linky AI to connect ambitious founders and builders worldwide.
                       </p>
                     </div>
 

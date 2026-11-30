@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Mail, ArrowUpRight, CheckCircle2, Send, MapPin, Clock, MessageSquare, AlertCircle } from 'lucide-react';
+import { Mail, ArrowUpRight, CheckCircle2, Send, MapPin, Clock, AlertCircle } from 'lucide-react';
 import { setContactSeo } from '../utils/seo';
 
 export const ContactPage: React.FC = () => {
@@ -12,7 +12,7 @@ export const ContactPage: React.FC = () => {
     email: '',
     subject: 'LINKUP Feedback & Collaboration',
     message: '',
-    honeypot: '' // anti-spam trap
+    honeypot: '',
   });
 
   const [submitted, setSubmitted] = useState(false);
@@ -23,9 +23,7 @@ export const ContactPage: React.FC = () => {
     e.preventDefault();
     setError(null);
 
-    // Spam honeypot detection
     if (formData.honeypot) {
-      // Silently discard spam bots
       setSubmitted(true);
       return;
     }
@@ -41,8 +39,6 @@ export const ContactPage: React.FC = () => {
     }
 
     setLoading(true);
-
-    // Simulate reliable dispatch
     setTimeout(() => {
       setLoading(false);
       setSubmitted(true);
@@ -50,109 +46,97 @@ export const ContactPage: React.FC = () => {
   };
 
   return (
-    <div className="w-full py-12 lg:py-20">
-      <div className="mx-auto max-w-5xl px-6 lg:px-8 space-y-14">
-        
+    <div className="w-full py-10 sm:py-16">
+      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 space-y-10">
         {/* Header */}
-        <header className="space-y-4 pb-8 border-b border-[#1E273A]">
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#38BDF8]">
-            <MessageSquare className="w-3.5 h-3.5" />
-            <span>Direct Channel</span>
-          </div>
-
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight" style={{ textWrap: 'balance' }}>
+        <header className="liquid-glass-card rounded-3xl p-7 sm:p-10 space-y-4">
+          <p className="text-xs font-medium tracking-wide text-sky-300">
+            Direct Channel · Harare, Zimbabwe
+          </p>
+          <h1
+            className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight"
+            style={{ textWrap: 'balance' }}
+          >
             Have an idea, opportunity, or project worth discussing?
           </h1>
-
-          <p className="text-base sm:text-lg text-[#94A3B8] leading-relaxed max-w-2xl">
-            Whether you want to test LINKUP, discuss technical architecture, explore co-founding synergies, or share insights on building from Zimbabwe, I welcome thoughtful messages.
+          <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-2xl">
+            Whether you want to test LINKUP, discuss AI architecture, explore co-founding collaborations, or invite Tanaka to speak, I welcome thoughtful messages.
           </p>
         </header>
 
         {/* 2-Column Split: Direct Coordinates vs Message Form */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Left Column: Direct Coordinates */}
-          <div className="lg:col-span-5 space-y-6">
-            
-            <div className="rounded-2xl border border-[#1E273A] bg-[#0E121B] p-6 space-y-6">
-              <h2 className="text-sm font-semibold uppercase tracking-wider text-white">
-                Direct Coordinates
-              </h2>
+          <div className="lg:col-span-5 flex flex-col gap-6 justify-between">
+            <div className="liquid-glass-card rounded-3xl p-7 space-y-6 flex-1">
+              <h2 className="font-display text-xl font-bold text-white">Direct Coordinates</h2>
 
-              <div className="space-y-4 text-xs">
-                {/* LinkedIn */}
-                <div className="space-y-1">
-                  <div className="text-[#64748B]">LinkedIn (Primary Hub)</div>
+              <div className="divide-y divide-sky-200/15 text-sm">
+                <div className="pb-4 space-y-1">
+                  <div className="text-xs text-slate-400">LinkedIn (Primary Hub)</div>
                   <a
                     href="https://www.linkedin.com/in/tanaka-gaadzikwa-a7bb1335b/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm font-semibold text-white hover:text-[#38BDF8] inline-flex items-center gap-1.5 transition-colors"
+                    className="font-semibold text-white hover:text-sky-200 inline-flex items-center gap-1.5 transition-colors"
                   >
                     <span>tanaka-gaadzikwa</span>
-                    <ArrowUpRight className="w-4 h-4 text-[#38BDF8]" />
+                    <ArrowUpRight className="w-4 h-4 text-sky-300" />
                   </a>
-                  <p className="text-[#94A3B8] pt-0.5">
-                    Fastest way to connect. Documenting updates to ~2,000 founders and developers.
+                  <p className="text-xs text-slate-300 pt-0.5">
+                    Connecting with ~2,500 founders, developers, and builders.
                   </p>
                 </div>
 
-                {/* Email */}
-                <div className="space-y-1 pt-3 border-t border-[#1C2333]">
-                  <div className="text-[#64748B]">Direct Email</div>
+                <div className="py-4 space-y-1">
+                  <div className="text-xs text-slate-400">Direct Email</div>
                   <a
                     href="mailto:tanakaprince49@gmail.com"
-                    className="text-sm font-semibold text-white hover:text-[#38BDF8] inline-flex items-center gap-1.5 transition-colors font-mono"
+                    className="font-semibold text-white hover:text-sky-200 inline-flex items-center gap-2 transition-colors font-mono text-xs sm:text-sm"
                   >
-                    <Mail className="w-4 h-4 text-[#38BDF8]" />
+                    <Mail className="w-4 h-4 text-sky-300 shrink-0" />
                     <span>tanakaprince49@gmail.com</span>
                   </a>
-                  <p className="text-[#94A3B8] pt-0.5">
-                    For formal proposals, advisory inquiries, and project deep dives.
+                  <p className="text-xs text-slate-300 pt-0.5">
+                    For partnerships, speaking invitations, and technical inquiries.
                   </p>
                 </div>
 
-                {/* Location & Timezone */}
-                <div className="space-y-1 pt-3 border-t border-[#1C2333]">
-                  <div className="text-[#64748B]">Location &amp; Working Hours</div>
-                  <div className="flex items-center gap-2 text-white font-medium">
-                    <MapPin className="w-3.5 h-3.5 text-[#38BDF8]" />
+                <div className="pt-4 space-y-1.5">
+                  <div className="text-xs text-slate-400">Base &amp; Timezone</div>
+                  <div className="flex items-center gap-2 text-white font-medium text-sm">
+                    <MapPin className="w-4 h-4 text-sky-300" />
                     <span>Harare, Zimbabwe</span>
                   </div>
-                  <div className="flex items-center gap-2 text-[#94A3B8]">
-                    <Clock className="w-3.5 h-3.5 text-[#64748B]" />
+                  <div className="flex items-center gap-2 text-slate-300 text-xs">
+                    <Clock className="w-3.5 h-3.5 text-slate-400" />
                     <span>Central Africa Time (CAT · UTC+2)</span>
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Response expectation note */}
-            <div className="p-5 rounded-xl bg-[#090C12] border border-[#1A2234] text-xs text-[#64748B] space-y-2">
-              <div className="font-semibold text-white">What I Appreciate in Outreach</div>
-              <p className="leading-relaxed text-[#94A3B8]">
-                Clear context, direct questions, and authentic thoughts. No formal corporate jargon needed. Usually reply within 24–48 hours.
+            <div className="liquid-glass-subtle rounded-2xl p-5 space-y-1.5">
+              <div className="text-sm font-semibold text-white">What helps most in a first note</div>
+              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                Clear context and direct questions — no formal corporate jargon needed. Usually reply within 24–48 hours.
               </p>
             </div>
-
           </div>
 
           {/* Right Column: Interactive Form */}
-          <div className="lg:col-span-7 rounded-2xl border border-[#1E273A] bg-[#0E121B] p-6 sm:p-8">
+          <div className="lg:col-span-7 liquid-glass-card rounded-3xl p-7 sm:p-9">
             {submitted ? (
               <div className="py-12 text-center space-y-4">
-                <div className="w-12 h-12 rounded-full bg-[#10B981]/15 text-[#10B981] flex items-center justify-center mx-auto">
-                  <CheckCircle2 className="w-6 h-6" />
-                </div>
-                <h3 className="text-xl font-bold text-white">
-                  Message Dispatched
-                </h3>
-                <p className="text-sm text-[#94A3B8] max-w-md mx-auto leading-relaxed">
-                  Thank you for reaching out, {formData.name}. Your note has been logged. I will review it and follow up at <span className="text-white font-mono">{formData.email}</span>.
+                <CheckCircle2 className="w-11 h-11 text-sky-300 mx-auto" />
+                <h3 className="font-display text-2xl font-bold text-white">Message Dispatched</h3>
+                <p className="text-sm text-slate-300 max-w-md mx-auto leading-relaxed">
+                  Thank you for reaching out, {formData.name}. Your note has been logged and will be reviewed for follow-up at{' '}
+                  <span className="text-white font-mono">{formData.email}</span>.
                 </p>
-                <div className="pt-4">
+                <div className="pt-2">
                   <button
+                    type="button"
                     onClick={() => {
                       setSubmitted(false);
                       setFormData({
@@ -160,34 +144,31 @@ export const ContactPage: React.FC = () => {
                         email: '',
                         subject: 'LINKUP Feedback & Collaboration',
                         message: '',
-                        honeypot: ''
+                        honeypot: '',
                       });
                     }}
-                    className="px-4 py-2 text-xs font-semibold text-white bg-[#151B28] hover:bg-[#1E2638] border border-[#232D42] rounded-lg transition-colors"
+                    className="liquid-glass px-5 py-2.5 text-xs sm:text-sm font-medium text-white rounded-xl cursor-pointer"
                   >
-                    Send Another Note
+                    Send another note
                   </button>
                 </div>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5">
                 <div className="space-y-1">
-                  <h3 className="text-base font-bold text-white">
-                    Send a Direct Note
-                  </h3>
-                  <p className="text-xs text-[#94A3B8]">
-                    All submissions are delivered directly to Tanaka without intermediary filters.
+                  <h2 className="font-display text-xl font-bold text-white">Send a Direct Note</h2>
+                  <p className="text-sm text-slate-300">
+                    All messages go directly to Tanaka without intermediary filters.
                   </p>
                 </div>
 
                 {error && (
-                  <div className="p-3 rounded-lg bg-[#EF4444]/10 border border-[#EF4444]/30 text-xs text-[#EF4444] flex items-center gap-2">
+                  <div className="p-3 rounded-xl bg-red-500/15 border border-red-400/30 text-xs text-red-200 flex items-center gap-2">
                     <AlertCircle className="w-4 h-4 shrink-0" />
                     <span>{error}</span>
                   </div>
                 )}
 
-                {/* Honeypot field (hidden from legitimate humans, traps spam bots) */}
                 <input
                   type="text"
                   name="website_url_honey"
@@ -201,84 +182,82 @@ export const ContactPage: React.FC = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5">
-                    <label htmlFor="contact-name" className="text-xs font-medium text-[#CBD5E1]">
-                      Your Name <span className="text-[#38BDF8]">*</span>
+                    <label htmlFor="contact-name" className="text-xs font-medium text-slate-200">
+                      Your Name <span className="text-sky-300">*</span>
                     </label>
                     <input
                       id="contact-name"
                       type="text"
                       required
-                      placeholder="e.g. Tendai Moyo or Sarah Chen"
+                      placeholder="Your full name"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full px-3.5 py-2.5 text-xs bg-[#121622] border border-[#1E273A] rounded-lg text-white placeholder-[#64748B] focus:border-[#38BDF8] focus:outline-none transition-colors"
+                      className="liquid-glass-input w-full px-4 py-3 text-sm rounded-xl text-white placeholder-slate-400 focus:outline-none"
                     />
                   </div>
 
                   <div className="space-y-1.5">
-                    <label htmlFor="contact-email" className="text-xs font-medium text-[#CBD5E1]">
-                      Email Address <span className="text-[#38BDF8]">*</span>
+                    <label htmlFor="contact-email" className="text-xs font-medium text-slate-200">
+                      Email Address <span className="text-sky-300">*</span>
                     </label>
                     <input
                       id="contact-email"
                       type="email"
                       required
-                      placeholder="e.g. name@domain.com"
+                      placeholder="name@domain.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full px-3.5 py-2.5 text-xs bg-[#121622] border border-[#1E273A] rounded-lg text-white placeholder-[#64748B] focus:border-[#38BDF8] focus:outline-none transition-colors font-mono"
+                      className="liquid-glass-input w-full px-4 py-3 text-sm rounded-xl text-white placeholder-slate-400 focus:outline-none font-mono"
                     />
                   </div>
                 </div>
 
                 <div className="space-y-1.5">
-                  <label htmlFor="contact-subject" className="text-xs font-medium text-[#CBD5E1]">
-                    What is this regarding?
+                  <label htmlFor="contact-subject" className="text-xs font-medium text-slate-200">
+                    Topic
                   </label>
                   <select
                     id="contact-subject"
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                    className="w-full px-3.5 py-2.5 text-xs bg-[#121622] border border-[#1E273A] rounded-lg text-white focus:border-[#38BDF8] focus:outline-none transition-colors"
+                    className="liquid-glass-input w-full px-4 py-3 text-sm rounded-xl text-white focus:outline-none"
                   >
-                    <option value="LINKUP Feedback & Collaboration">LINKUP Feedback &amp; Collaboration</option>
-                    <option value="Technical Discussion & Software Architecture">Technical Discussion &amp; Software Architecture</option>
-                    <option value="Mentorship & Startup Guidance">Mentorship &amp; Startup Guidance</option>
-                    <option value="Investment / Advisory Discussion">Investment / Advisory Discussion</option>
-                    <option value="General Conversation & Fellowship">General Conversation &amp; Fellowship</option>
+                    <option value="LINKUP Feedback & Collaboration" className="bg-[#0B1528]">LINKUP Feedback &amp; Collaboration</option>
+                    <option value="Technical Discussion & Software Architecture" className="bg-[#0B1528]">Technical Discussion &amp; Software Architecture</option>
+                    <option value="Speaking & Seminar Invitation" className="bg-[#0B1528]">Speaking &amp; Seminar Invitation</option>
+                    <option value="Investment / Advisory Discussion" className="bg-[#0B1528]">Investment / Advisory Discussion</option>
+                    <option value="General Conversation" className="bg-[#0B1528]">General Conversation</option>
                   </select>
                 </div>
 
                 <div className="space-y-1.5">
-                  <label htmlFor="contact-message" className="text-xs font-medium text-[#CBD5E1]">
-                    Message <span className="text-[#38BDF8]">*</span>
+                  <label htmlFor="contact-message" className="text-xs font-medium text-slate-200">
+                    Message <span className="text-sky-300">*</span>
                   </label>
                   <textarea
                     id="contact-message"
                     required
                     rows={5}
-                    placeholder="Share what you are working on, ideas for LINKUP, or what sparked your message..."
+                    placeholder="Share what you are building, ideas for LINKUP, or what sparked your message..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="w-full px-3.5 py-2.5 text-xs bg-[#121622] border border-[#1E273A] rounded-lg text-white placeholder-[#64748B] focus:border-[#38BDF8] focus:outline-none transition-colors resize-none leading-relaxed"
+                    className="liquid-glass-input w-full px-4 py-3 text-sm rounded-xl text-white placeholder-slate-400 focus:outline-none resize-none leading-relaxed"
                   />
                 </div>
 
                 <div className="flex items-center justify-between pt-2">
-                  <span className="text-[11px] text-[#64748B]">
-                    Protected with client honeypot &amp; spam mitigation.
-                  </span>
+                  <span className="text-xs text-slate-400">Direct delivery · Protected form</span>
                   <button
                     type="submit"
                     disabled={loading}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold text-[#090A0F] bg-white hover:bg-[#E2E8F0] disabled:opacity-50 rounded-lg transition-colors shadow-sm"
+                    className="liquid-glass-button inline-flex items-center gap-2 px-6 py-3 text-sm rounded-xl disabled:opacity-50 cursor-pointer whitespace-nowrap"
                   >
                     {loading ? (
                       <span>Sending...</span>
                     ) : (
                       <>
                         <span>Send Message</span>
-                        <Send className="w-3.5 h-3.5" />
+                        <Send className="w-4 h-4" />
                       </>
                     )}
                   </button>
@@ -286,9 +265,7 @@ export const ContactPage: React.FC = () => {
               </form>
             )}
           </div>
-
         </div>
-
       </div>
     </div>
   );

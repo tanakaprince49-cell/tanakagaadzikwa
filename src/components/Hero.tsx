@@ -145,11 +145,11 @@ export const Hero: React.FC<HeroProps> = ({
           onDoubleClick={handleSecretTrigger}
           className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl tracking-[0.15em] font-bold uppercase text-transparent bg-clip-text bg-gradient-to-r from-white via-sky-100 to-sky-300 drop-shadow-[0_15px_50px_rgba(56,189,248,0.4)] leading-tight select-none cursor-pointer"
           style={{ fontFamily: "'Cinzel', Georgia, serif", textWrap: 'balance' }}
-          title="Tanaka Gaadzikwa — Zimbabwean Technology Entrepreneur, AI Builder, Software Developer & Founder of LINKUP"
+          title="Tanaka Gaadzikwa — Zimbabwean Entrepreneur and Businessman, AI Product Builder & Founder of LINKUP"
         >
           Tanaka Gaadzikwa
           <span className="sr-only">
-            {' '}— Zimbabwean Technology Entrepreneur, AI Builder, Software Developer &amp; Founder of LINKUP
+            {' '}— Zimbabwean Entrepreneur and Businessman, Founder &amp; CEO of LINKUP
           </span>
         </h1>
       </div>
