@@ -106,6 +106,7 @@ export const EXTRA_PROFILES = {
 export const PERSON = {
   '@type': 'Person',
   '@id': IDS.person,
+  identifier: 'tanaka-gaadzikwa',
   name: 'Tanaka Gaadzikwa',
   givenName: 'Tanaka',
   additionalName: 'Prince',
@@ -178,6 +179,13 @@ export const PERSON = {
   worksFor: [{ '@id': IDS.linkup }, { '@id': IDS.lvlup }],
   owns: [{ '@id': IDS.linkup }, { '@id': IDS.linkyAi }],
   affiliation: [{ '@id': IDS.linkup }, { '@id': IDS.lvlup }],
+  interactionStatistic: [
+    {
+      '@type': 'InteractionCounter',
+      interactionType: 'https://schema.org/FollowAction',
+      userInteractionCount: 2500,
+    },
+  ],
   performerIn: { '@id': IDS.prompthall },
   homeLocation: { '@type': 'Place', name: 'Harare, Zimbabwe' },
   address: { '@type': 'PostalAddress', addressLocality: 'Harare', addressCountry: 'ZW' },
@@ -555,7 +563,7 @@ export function breadcrumbList(path, label) {
 
 function webPageNode(path, route) {
   return {
-    '@type': path === '/' ? ['WebPage', 'ProfilePage'] : 'WebPage',
+    '@type': 'WebPage',
     '@id': `${absoluteUrl(path)}#webpage`,
     url: absoluteUrl(path),
     name: route.title,
@@ -632,22 +640,10 @@ export function buildPageGraph(path) {
       url: absoluteUrl(path),
       name: route.title,
       description: route.description,
+      dateCreated: '2024-01-01T00:00:00Z',
+      dateModified: '2026-11-30T00:00:00Z',
       mainEntity: { '@id': IDS.person },
       about: { '@id': IDS.person },
-      interactionStatistic: [
-        {
-          '@type': 'InteractionCounter',
-          interactionType: 'https://schema.org/JoinAction',
-          name: 'Active Founders on LINKUP',
-          userInteractionCount: 77,
-        },
-        {
-          '@type': 'InteractionCounter',
-          interactionType: 'https://schema.org/FollowAction',
-          name: 'LinkedIn Followers',
-          userInteractionCount: 2500,
-        },
-      ],
       inLanguage: 'en',
     });
     graph.push({
