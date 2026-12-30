@@ -36,8 +36,8 @@ export const LinkupPage: React.FC = () => {
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-10">
         {/* Hero Header */}
         <header className="liquid-glass-card rounded-3xl p-7 sm:p-10 space-y-6">
-          <div className="flex items-center gap-2 text-xs font-medium tracking-wide text-sky-300">
-            <LinkupLogo className="w-4 h-4 text-sky-300" />
+          <div className="flex items-center gap-2 text-xs font-medium tracking-wide text-blue-200">
+            <LinkupLogo className="w-4 h-4 text-blue-200" />
             <span>Flagship Venture · Founded by Tanaka Gaadzikwa</span>
           </div>
 
@@ -48,8 +48,8 @@ export const LinkupPage: React.FC = () => {
             LINKUP — AI-Powered Networking &amp; Co-Founder Matchmaking
           </h1>
 
-          <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-3xl">
-            Founded and built independently by Zimbabwean technology entrepreneur <strong className="text-white">Tanaka Gaadzikwa</strong>, <strong className="text-white">LINKUP</strong> connects founders, software developers, designers, and ambitious builders through intelligent AI matchmaking.
+          <p className="text-base sm:text-lg text-indigo-100/90 leading-relaxed max-w-3xl">
+            Founded and built independently by Zimbabwean entrepreneur and businessman <strong className="text-white">Tanaka Gaadzikwa</strong>, <strong className="text-white">LINKUP</strong> connects founders, software developers, designers, and ambitious builders through intelligent AI matchmaking.
           </p>
 
           <div className="flex flex-wrap items-center gap-3 pt-1">
@@ -66,7 +66,7 @@ export const LinkupPage: React.FC = () => {
               href="https://play.google.com/store/apps/details?id=com.tana.linkup"
               target="_blank"
               rel="noopener noreferrer"
-              className="liquid-glass inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-medium text-white hover:text-sky-100 whitespace-nowrap shrink-0"
+              className="liquid-glass-chip inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-medium text-white whitespace-nowrap shrink-0"
             >
               <GooglePlayLogo className="w-4 h-4" />
               <span>Get LINKUP on Google Play</span>
@@ -77,19 +77,19 @@ export const LinkupPage: React.FC = () => {
         {/* Proof Metrics Strip */}
         <section className="liquid-glass-subtle rounded-2xl px-6 py-5 grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-4">
           <div className="space-y-0.5">
-            <div className="text-xs text-slate-400">Community</div>
+            <div className="text-xs text-indigo-200/70">Community</div>
             <div className="font-display text-2xl font-bold text-white tabular-nums">77+ Founders</div>
-            <p className="text-xs text-slate-300">Builders connecting across cohorts.</p>
+            <p className="text-xs text-indigo-100/75">Builders connecting across cohorts.</p>
           </div>
-          <div className="space-y-0.5 sm:border-l sm:border-sky-200/15 sm:pl-6">
-            <div className="text-xs text-slate-400">AI Engine</div>
+          <div className="space-y-0.5 sm:border-l sm:border-white/15 sm:pl-6">
+            <div className="text-xs text-indigo-200/70">AI Engine</div>
             <div className="font-display text-2xl font-bold text-white">Linky AI</div>
-            <p className="text-xs text-slate-300">Conversational collaborator discovery.</p>
+            <p className="text-xs text-indigo-100/75">Conversational collaborator discovery.</p>
           </div>
-          <div className="space-y-0.5 sm:border-l sm:border-sky-200/15 sm:pl-6">
-            <div className="text-xs text-slate-400">Availability</div>
+          <div className="space-y-0.5 sm:border-l sm:border-white/15 sm:pl-6">
+            <div className="text-xs text-indigo-200/70">Availability</div>
             <div className="font-display text-2xl font-bold text-white">Android &amp; Web</div>
-            <p className="text-xs text-slate-300">Google Play &amp; linkupbuild.com</p>
+            <p className="text-xs text-indigo-100/75">Google Play &amp; linkupbuild.com</p>
           </div>
         </section>
 
@@ -99,13 +99,13 @@ export const LinkupPage: React.FC = () => {
             <h2 className="font-display text-2xl font-bold text-white tracking-tight">
               Why Tanaka Gaadzikwa Built LINKUP
             </h2>
-            <div className="space-y-4 text-[15px] sm:text-base text-slate-200/90 leading-relaxed">
+            <div className="space-y-4 text-[15px] sm:text-base text-indigo-100/90 leading-relaxed">
               <p>
                 Early-stage startup founders, independent software developers, and product designers often struggle to find reliable collaborators. Traditional professional networks optimize for resumes and corporate job titles rather than what builders actually want to create together.
               </p>
               <p>
                 LINKUP introduces AI-powered networking built specifically for startup collaboration. Builders share their startup goals, technical stack, and working style with{' '}
-                <a href="/linky-ai" className="text-sky-200 underline decoration-sky-300/40 underline-offset-4 hover:text-white font-medium">
+                <a href="/linky-ai" className="text-blue-200 underline decoration-blue-300/60 underline-offset-4 hover:text-white font-medium">
                   Linky AI
                 </a>
                 , which matches founders with compatible developers, designers, and co-founders.
@@ -113,26 +113,26 @@ export const LinkupPage: React.FC = () => {
             </div>
           </div>
 
-          <div className="pt-8 border-t border-sky-200/15 grid grid-cols-1 sm:grid-cols-2 gap-8">
+          <div className="pt-8 border-t border-white/15 grid grid-cols-1 sm:grid-cols-2 gap-8">
             {pillars.map((pillar) => (
               <div key={pillar.num} className="space-y-2">
-                <span className="font-mono text-xs text-sky-300">{pillar.num}</span>
+                <span className="text-xs text-blue-200 font-semibold">{pillar.num}</span>
                 <h3 className="font-display text-lg font-semibold text-white">{pillar.title}</h3>
-                <p className="text-sm text-slate-300 leading-relaxed">{pillar.desc}</p>
+                <p className="text-sm text-indigo-100/75 leading-relaxed">{pillar.desc}</p>
               </div>
             ))}
           </div>
 
-          <div className="pt-6 border-t border-sky-200/15 flex flex-wrap items-center justify-between gap-4 text-sm">
+          <div className="pt-6 border-t border-white/15 flex flex-wrap items-center justify-between gap-4 text-sm">
             <div className="flex flex-wrap gap-5 font-medium">
-              <a href="/linky-ai" className="inline-flex items-center gap-1 text-sky-200 hover:text-white transition-colors">
+              <a href="/linky-ai" className="inline-flex items-center gap-1 text-blue-200 hover:text-white transition-colors">
                 <span>Explore Linky AI</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
-              <a href="/about" className="text-slate-300 hover:text-white transition-colors">About Tanaka Gaadzikwa</a>
-              <a href="/projects" className="text-slate-300 hover:text-white transition-colors">All Projects</a>
+              <a href="/about" className="text-indigo-100/75 hover:text-white transition-colors">About Tanaka Gaadzikwa</a>
+              <a href="/projects" className="text-indigo-100/75 hover:text-white transition-colors">All Projects</a>
             </div>
-            <a href="/contact" className="text-sky-200 hover:text-white font-medium transition-colors">
+            <a href="/contact" className="text-blue-200 hover:text-white font-medium transition-colors">
               Partner with LINKUP →
             </a>
           </div>

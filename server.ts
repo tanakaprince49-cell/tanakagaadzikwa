@@ -194,9 +194,12 @@ async function startServer() {
     const staticRoutes = [
       { loc: 'https://www.tanakagaadzikwa.com/', priority: '1.0', changefreq: 'daily', lastmod: today },
       { loc: 'https://www.tanakagaadzikwa.com/about', priority: '0.9', changefreq: 'weekly', lastmod: today },
+      { loc: 'https://www.tanakagaadzikwa.com/linkup', priority: '0.9', changefreq: 'weekly', lastmod: today },
+      { loc: 'https://www.tanakagaadzikwa.com/linky-ai', priority: '0.9', changefreq: 'weekly', lastmod: today },
       { loc: 'https://www.tanakagaadzikwa.com/projects', priority: '0.9', changefreq: 'weekly', lastmod: today },
       { loc: 'https://www.tanakagaadzikwa.com/now', priority: '0.8', changefreq: 'weekly', lastmod: today },
       { loc: 'https://www.tanakagaadzikwa.com/blogs', priority: '1.0', changefreq: 'daily', lastmod: today },
+      { loc: 'https://www.tanakagaadzikwa.com/press', priority: '0.6', changefreq: 'monthly', lastmod: today },
       { loc: 'https://www.tanakagaadzikwa.com/contact', priority: '0.8', changefreq: 'monthly', lastmod: today },
       { loc: 'https://www.tanakagaadzikwa.com/privacy', priority: '0.7', changefreq: 'monthly', lastmod: today },
       { loc: 'https://www.tanakagaadzikwa.com/terms', priority: '0.7', changefreq: 'monthly', lastmod: today },
@@ -216,7 +219,7 @@ async function startServer() {
       if (route.loc === 'https://www.tanakagaadzikwa.com/' || route.loc === 'https://www.tanakagaadzikwa.com/blogs') {
         xml += `    <image:image>\n`;
         xml += `      <image:loc>https://i.ibb.co/pvvN63sV/20260526-181511.webp</image:loc>\n`;
-        xml += `      <image:title>Tanaka Gaadzikwa - Young Entrepreneur, Startup Cupid &amp; Minister of AI</image:title>\n`;
+        xml += `      <image:title>Tanaka Gaadzikwa - Entrepreneur and Businessman · Founder &amp; CEO of LINKUP</image:title>\n`;
         xml += `      <image:caption>Official portrait of Tanaka Gaadzikwa from Harare, Zimbabwe.</image:caption>\n`;
         xml += `    </image:image>\n`;
       }

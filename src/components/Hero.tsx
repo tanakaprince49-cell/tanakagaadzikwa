@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { ChevronsDown, X, ArrowRight, Sparkles } from 'lucide-react';
+import { ChevronsDown, X, ArrowRight, ArrowUpRight } from 'lucide-react';
 
 interface HeroProps {
   onScrollDown: () => void;
@@ -8,11 +8,11 @@ interface HeroProps {
   onNavigateToBlogs?: () => void;
 }
 
-export const Hero: React.FC<HeroProps> = ({ 
-  onScrollDown, 
-  onNavigate, 
+export const Hero: React.FC<HeroProps> = ({
+  onScrollDown,
+  onNavigate,
   onOpenSearchSimulator,
-  onNavigateToBlogs 
+  onNavigateToBlogs,
 }) => {
   const [imageLoaded, setImageLoaded] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -72,167 +72,209 @@ export const Hero: React.FC<HeroProps> = ({
   };
 
   const menuItems = [
-    { id: 'about', label: 'About', number: '01', desc: 'Background, identity, and convictions' },
-    { id: 'journey', label: 'The Journey', number: '02', desc: 'From curiosity to building software in Zimbabwe' },
-    { id: 'companies', label: 'Ventures & LINKUP', number: '03', desc: 'Flagship AI matchmaking platform for builders' },
-    { id: 'projects', label: 'Projects & Experiments', number: '04', desc: 'Software prototypes and applications' },
-    { id: 'ai-tech', label: 'AI & Technology', number: '05', desc: 'Conversational agents, vector search & emerging markets' },
-    { id: 'blogs', label: 'Blogs & Stories', number: '06', desc: 'Open publishing, Google News indexing & author profiles' },
-    { id: 'philosophy', label: 'Philosophy & Recognition', number: '07', desc: 'Startup Cupid, Minister of AI & core principles' },
-    { id: 'contact', label: 'Connect & Inquiries', number: '08', desc: 'Direct message dispatch & digital headquarters' },
+    { id: 'about', label: 'About', number: '01', desc: 'Entrepreneur, profile, and background' },
+    { id: 'journey', label: 'The Journey', number: '02', desc: 'Building from curiosity in Harare, Zimbabwe' },
+    { id: 'companies', label: 'Ventures & LINKUP', number: '03', desc: 'AI-powered networking for founders and builders' },
+    { id: 'ai-tech', label: 'AI & Technology', number: '04', desc: 'Agents, matchmaking, and emerging markets' },
+    { id: 'philosophy', label: 'Philosophy & Recognition', number: '05', desc: 'Startup Cupid, The Minister of AI & principles' },
+    { id: 'blogs', label: 'Blogs & Stories', number: '06', desc: 'Articles, insights, and community publishing' },
+    { id: 'contact', label: 'Connect & Inquiries', number: '07', desc: 'Direct message and official digital channels' },
+  ];
+
+  const pageLinks = [
+    { href: '/about', label: 'Biography' },
+    { href: '/linkup', label: 'LINKUP' },
+    { href: '/linky-ai', label: 'Linky AI' },
+    { href: '/projects', label: 'Projects' },
+    { href: '/now', label: 'Now' },
+    { href: '/blogs', label: 'Blogs' },
+    { href: '/contact', label: 'Contact' },
   ];
 
   return (
-    <section 
+    <section
       id="hero"
-      className="relative w-full h-screen min-h-[700px] flex flex-col items-center justify-between overflow-hidden bg-black py-6 px-6 lg:px-12"
+      className="relative mx-auto mt-4 sm:mt-6 w-[calc(100%-2rem)] sm:w-[calc(100%-3rem)] lg:w-[calc(100%-5rem)] max-w-6xl liquid-glass-card rounded-3xl py-5 px-5 sm:py-7 sm:px-8 lg:px-10"
     >
-      {/* Background Portrait Image - Full Screen Edge-to-Edge */}
-      <div className="absolute inset-0 z-0">
-        <img
-          src={portraitUrl}
-          alt="Tanaka Gaadzikwa"
-          referrerPolicy="no-referrer"
-          onLoad={() => setImageLoaded(true)}
-          className={`w-full h-full object-cover object-center filter brightness-[0.9] contrast-[1.05] transition-opacity duration-1000 ${
-            imageLoaded ? 'opacity-100' : 'opacity-0'
-          }`}
-        />
-
-        {/* Pitch Midnight Vignette Overlays blending into #0B1120 */}
-        <div 
-          className="absolute inset-0 bg-gradient-to-t from-[#0B1120] via-black/30 to-black/60 pointer-events-none" 
-          aria-hidden="true"
-        />
-      </div>
-
-      {/* Top Header: Only Brand Name on left + 3-Stripe Menu on right */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto flex items-center justify-between gap-4 pt-2">
+      {/* Top Header: Brand Name on left + 3-Stripe Menu on right */}
+      <div className="relative z-10 w-full flex items-center justify-between gap-4 pb-5 border-b border-white/15">
         {/* Top Brand Name - Secret Double-Tap Target */}
-        <div 
+        <div
           onClick={handleTap}
           onDoubleClick={handleSecretTrigger}
-          className="font-serif text-xs sm:text-sm tracking-[0.35em] text-white/95 hover:text-white uppercase select-none cursor-pointer transition-colors py-2 shrink-0 font-medium"
+          className="font-serif text-xs sm:text-sm tracking-[0.3em] text-white hover:text-blue-200 uppercase select-none cursor-pointer transition-colors py-1 shrink-0 font-medium"
           title="Tanaka Gaadzikwa"
         >
           Tanaka Gaadzikwa
         </div>
 
-        {/* 3-Striped Hamburger Menu Button */}
+        {/* 3-Striped Hamburger Menu Button - Frosted Liquid Glass */}
         <button
           type="button"
           onClick={() => setIsMenuOpen(true)}
-          className="p-2 sm:px-3 sm:py-2 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white transition-all cursor-pointer flex items-center gap-2.5 group shrink-0 active:scale-95 shadow-sm"
+          className="p-2.5 sm:px-3.5 sm:py-2 rounded-xl liquid-glass-hero-chip text-white transition-all cursor-pointer flex items-center gap-2.5 group shrink-0 active:scale-95"
           aria-label="Open Navigation Menu"
           title="Open Sections Menu"
         >
           {/* 3 Stripes */}
           <div className="w-5 h-3.5 flex flex-col justify-between items-center py-0.5">
-            <span className="w-5 h-0.5 bg-white rounded-full transition-colors group-hover:bg-sky-300" />
-            <span className="w-5 h-0.5 bg-white rounded-full transition-colors group-hover:bg-sky-300" />
-            <span className="w-5 h-0.5 bg-white rounded-full transition-colors group-hover:bg-sky-300" />
+            <span className="w-5 h-0.5 bg-white rounded-full transition-colors group-hover:bg-blue-200" />
+            <span className="w-5 h-0.5 bg-white rounded-full transition-colors group-hover:bg-blue-200" />
+            <span className="w-5 h-0.5 bg-white rounded-full transition-colors group-hover:bg-blue-200" />
           </div>
-          <span className="font-serif text-[10px] sm:text-xs tracking-[0.2em] uppercase text-white/90 font-medium hidden sm:inline">
+          <span className="font-serif text-[10px] sm:text-xs tracking-[0.2em] uppercase text-white font-medium hidden sm:inline">
             Menu
           </span>
         </button>
       </div>
 
-      {/* Main Center Content Area: Name Only */}
-      <div className="relative z-10 w-full max-w-6xl mx-auto flex-1 flex flex-col items-center justify-center text-center my-auto">
-        <h1 
-          onClick={handleTap}
-          onDoubleClick={handleSecretTrigger}
-          className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl tracking-[0.15em] font-bold uppercase text-transparent bg-clip-text bg-gradient-to-r from-white via-sky-100 to-sky-300 drop-shadow-[0_15px_50px_rgba(56,189,248,0.4)] leading-tight select-none cursor-pointer"
-          style={{ fontFamily: "'Cinzel', Georgia, serif", textWrap: 'balance' }}
-          title="Tanaka Gaadzikwa — Zimbabwean Entrepreneur and Businessman, AI Product Builder & Founder of LINKUP"
-        >
-          Tanaka Gaadzikwa
-          <span className="sr-only">
-            {' '}— Zimbabwean Entrepreneur and Businessman, Founder &amp; CEO of LINKUP
-          </span>
-        </h1>
+      {/* Main Hero Grid: Unobstructed Title + Actions on Left, Full-Face Vertical Portrait on Right */}
+      <div className="relative z-10 pt-6 sm:pt-7 grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-10 items-center">
+        {/* Left: Headline & Controls */}
+        <div className="md:col-span-7 flex flex-col items-center md:items-start text-center md:text-left gap-4 sm:gap-5">
+          <h1
+            onClick={handleTap}
+            onDoubleClick={handleSecretTrigger}
+            className="text-3xl sm:text-5xl lg:text-6xl tracking-[0.08em] font-bold uppercase text-white drop-shadow-[0_6px_24px_rgba(5,3,54,0.45)] leading-[1.08] select-none cursor-pointer"
+            style={{ fontFamily: "'Cinzel', Georgia, serif", textWrap: 'balance' }}
+            title="Tanaka Gaadzikwa — Zimbabwean Entrepreneur and Businessman, Founder & CEO of LINKUP"
+          >
+            Tanaka Gaadzikwa
+            <span className="sr-only">
+              {' '}— Zimbabwean Entrepreneur and Businessman, Founder &amp; CEO of LINKUP
+            </span>
+          </h1>
+
+          <p className="text-sm sm:text-base text-indigo-100/90 max-w-xl leading-relaxed">
+            Zimbabwean Entrepreneur and Businessman · Founder &amp; CEO of LINKUP · Harare, Zimbabwe
+          </p>
+
+          <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 pt-1">
+            <button
+              type="button"
+              onClick={onScrollDown}
+              className="liquid-glass-button inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm cursor-pointer"
+            >
+              <span>Read Profile</span>
+              <ChevronsDown className="w-4 h-4" />
+            </button>
+            <a
+              href="https://linkupbuild.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="liquid-glass-chip inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-white"
+            >
+              <span>LINKUP</span>
+              <ArrowUpRight className="w-4 h-4" />
+            </a>
+          </div>
+        </div>
+
+        {/* Right: Portrait Image Frame — Vertical Aspect, No Text Overlay, Face Centered */}
+        <div className="md:col-span-5 flex justify-center md:justify-end">
+          <div className="relative w-[220px] sm:w-[250px] lg:w-[270px] h-[290px] sm:h-[330px] lg:h-[350px] rounded-2xl overflow-hidden border border-blue-200/25 bg-[#050336] shadow-[0_20px_50px_-14px_rgba(2,1,24,0.85)]">
+            <img
+              src={portraitUrl}
+              alt="Tanaka Gaadzikwa"
+              referrerPolicy="no-referrer"
+              onLoad={() => setImageLoaded(true)}
+              className={`w-full h-full object-cover object-[center_45%] brightness-[1.03] contrast-[1.03] transition-opacity duration-700 ${
+                imageLoaded ? 'opacity-100' : 'opacity-0'
+              }`}
+            />
+          </div>
+        </div>
       </div>
 
-      {/* Bottom Scroll Indicator */}
-      <div className="relative z-10 pb-2 flex flex-col items-center">
-        <button
-          onClick={onScrollDown}
-          className="p-3 rounded-full bg-black/60 backdrop-blur-md border border-white/10 text-white/80 hover:text-white hover:border-white/30 transition-all duration-300 transform hover:translate-y-1 focus:outline-none cursor-pointer"
-          aria-label="Scroll down to About Tanaka"
-        >
-          <ChevronsDown className="w-5 h-5 stroke-[1.8] animate-bounce" />
-        </button>
-      </div>
-
-      {/* POP-UP SECTIONS OVERLAY (Opened by 3-Striped Nav) */}
+      {/* Dark-Blue Frosted Liquid Glass Navigation Overlay */}
       {isMenuOpen && (
-        <div 
-          className="fixed inset-0 z-50 bg-[#0B1120]/95 backdrop-blur-2xl flex flex-col p-6 sm:p-12 overflow-y-auto animate-in fade-in duration-200"
+        <div
+          className="fixed inset-0 z-50 bg-[#03011f]/86 backdrop-blur-2xl flex flex-col p-5 sm:p-10 overflow-y-auto"
           onClick={() => setIsMenuOpen(false)}
+          role="dialog"
+          aria-modal="true"
+          aria-label="Navigation Menu"
         >
-          <div 
-            className="w-full max-w-4xl mx-auto my-auto flex flex-col space-y-8"
+          <div
+            className="w-full max-w-4xl mx-auto my-auto liquid-glass-card rounded-3xl p-6 sm:p-10 flex flex-col gap-8"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Top Bar */}
-            <div className="flex items-center justify-between pb-6 border-b border-[#1E293B]/80">
-              <span className="font-serif text-xs sm:text-sm tracking-[0.35em] text-white/90 uppercase font-medium">
-                TANAKA GAADZIKWA
+            <div className="flex items-center justify-between pb-5 border-b border-white/15">
+              <span className="text-base text-white font-semibold">
+                Tanaka Gaadzikwa
               </span>
               <button
                 type="button"
                 onClick={() => setIsMenuOpen(false)}
-                className="p-2 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors cursor-pointer"
+                className="p-2.5 rounded-xl liquid-glass-chip text-white cursor-pointer"
                 aria-label="Close Menu"
               >
                 <X className="w-5 h-5" />
               </button>
             </div>
 
-            {/* Headline Sections List */}
-            <div className="space-y-1">
-              <span className="text-[10px] font-mono tracking-[0.25em] text-sky-400 uppercase">
-                Select a Headline Section
-              </span>
-              
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2">
+            {/* Section Links */}
+            <div className="space-y-4">
+              <p className="text-xs text-blue-200 font-medium">
+                Explore Sections
+              </p>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 {menuItems.map((item) => (
                   <button
                     key={item.id}
                     type="button"
                     onClick={() => handleSelectSection(item.id)}
-                    className="w-full text-left p-4 sm:p-5 rounded-2xl bg-white/[0.04] hover:bg-white/[0.1] border border-white/10 hover:border-sky-500/50 transition-all cursor-pointer group flex items-start justify-between gap-3 shadow-xs"
+                    className="w-full text-left p-4 sm:p-5 rounded-2xl liquid-glass cursor-pointer group flex items-start justify-between gap-3"
                   >
                     <div className="space-y-1">
-                      <div className="flex items-center gap-2">
-                        <span className="font-mono text-[10px] text-sky-400 font-semibold">
+                      <div className="flex items-center gap-2.5">
+                        <span className="text-xs text-blue-200 font-semibold tabular-nums">
                           {item.number}
                         </span>
-                        <h3 className="font-serif text-lg sm:text-xl text-white group-hover:text-sky-300 transition-colors font-medium">
+                        <span className="text-lg text-white group-hover:text-blue-200 transition-colors font-semibold">
                           {item.label}
-                        </h3>
+                        </span>
                       </div>
-                      <p className="text-xs text-zinc-400 line-clamp-1 leading-relaxed">
+                      <p className="text-xs text-indigo-100/75 leading-relaxed">
                         {item.desc}
                       </p>
                     </div>
 
-                    <ArrowRight className="w-4 h-4 text-zinc-500 group-hover:text-white group-hover:translate-x-1 transition-all shrink-0 mt-1" />
+                    <ArrowRight className="w-4 h-4 text-indigo-200/70 group-hover:text-white group-hover:translate-x-1 transition-all shrink-0 mt-1" />
                   </button>
                 ))}
               </div>
             </div>
 
-            {/* Quick Note */}
-            <div className="pt-4 border-t border-[#1E293B]/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-zinc-500 font-mono">
-              <span>Harare, Zimbabwe · Building Global Tech</span>
-              <span className="text-zinc-400">Click any section to view its headline</span>
+            {/* Dedicated Pages Row */}
+            <div className="pt-5 border-t border-white/15 flex flex-col gap-4">
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-2.5 text-sm">
+                <span className="text-xs text-indigo-200/70 mr-1">
+                  Pages
+                </span>
+                {pageLinks.map((link) => (
+                  <a
+                    key={link.href}
+                    href={link.href}
+                    onClick={() => setIsMenuOpen(false)}
+                    className="inline-flex items-center gap-1 text-indigo-100 hover:text-white font-medium transition-colors"
+                  >
+                    <span>{link.label}</span>
+                    <ArrowUpRight className="w-3.5 h-3.5 text-blue-300" />
+                  </a>
+                ))}
+              </div>
+
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-indigo-200/70">
+                <span>Harare, Zimbabwe · Entrepreneur and Businessman</span>
+                <span>tanakagaadzikwa.com</span>
+              </div>
             </div>
           </div>
         </div>
       )}
-
     </section>
   );
 };

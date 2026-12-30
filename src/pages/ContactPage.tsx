@@ -50,7 +50,7 @@ export const ContactPage: React.FC = () => {
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 space-y-10">
         {/* Header */}
         <header className="liquid-glass-card rounded-3xl p-7 sm:p-10 space-y-4">
-          <p className="text-xs font-medium tracking-wide text-sky-300">
+          <p className="text-sm font-medium text-blue-200">
             Direct Channel · Harare, Zimbabwe
           </p>
           <h1
@@ -59,7 +59,7 @@ export const ContactPage: React.FC = () => {
           >
             Have an idea, opportunity, or project worth discussing?
           </h1>
-          <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-2xl">
+          <p className="text-base sm:text-lg text-indigo-100/75 leading-relaxed max-w-2xl">
             Whether you want to test LINKUP, discuss AI architecture, explore co-founding collaborations, or invite Tanaka to speak, I welcome thoughtful messages.
           </p>
         </header>
@@ -71,45 +71,45 @@ export const ContactPage: React.FC = () => {
             <div className="liquid-glass-card rounded-3xl p-7 space-y-6 flex-1">
               <h2 className="font-display text-xl font-bold text-white">Direct Coordinates</h2>
 
-              <div className="divide-y divide-sky-200/15 text-sm">
+              <div className="divide-y divide-white/15 text-sm">
                 <div className="pb-4 space-y-1">
-                  <div className="text-xs text-slate-400">LinkedIn (Primary Hub)</div>
+                  <div className="text-xs text-indigo-200/70">LinkedIn (Primary Hub)</div>
                   <a
                     href="https://www.linkedin.com/in/tanaka-gaadzikwa-a7bb1335b/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-semibold text-white hover:text-sky-200 inline-flex items-center gap-1.5 transition-colors"
+                    className="font-semibold text-white hover:text-blue-200 inline-flex items-center gap-1.5 transition-colors"
                   >
                     <span>tanaka-gaadzikwa</span>
-                    <ArrowUpRight className="w-4 h-4 text-sky-300" />
+                    <ArrowUpRight className="w-4 h-4 text-blue-300" />
                   </a>
-                  <p className="text-xs text-slate-300 pt-0.5">
+                  <p className="text-xs text-indigo-100/75 pt-0.5">
                     Connecting with ~2,500 founders, developers, and builders.
                   </p>
                 </div>
 
                 <div className="py-4 space-y-1">
-                  <div className="text-xs text-slate-400">Direct Email</div>
+                  <div className="text-xs text-indigo-200/70">Direct Email</div>
                   <a
                     href="mailto:tanakaprince49@gmail.com"
-                    className="font-semibold text-white hover:text-sky-200 inline-flex items-center gap-2 transition-colors font-mono text-xs sm:text-sm"
+                    className="font-semibold text-white hover:text-blue-200 inline-flex items-center gap-2 transition-colors text-sm"
                   >
-                    <Mail className="w-4 h-4 text-sky-300 shrink-0" />
+                    <Mail className="w-4 h-4 text-blue-300 shrink-0" />
                     <span>tanakaprince49@gmail.com</span>
                   </a>
-                  <p className="text-xs text-slate-300 pt-0.5">
+                  <p className="text-xs text-indigo-100/75 pt-0.5">
                     For partnerships, speaking invitations, and technical inquiries.
                   </p>
                 </div>
 
                 <div className="pt-4 space-y-1.5">
-                  <div className="text-xs text-slate-400">Base &amp; Timezone</div>
+                  <div className="text-xs text-indigo-200/70">Base &amp; Timezone</div>
                   <div className="flex items-center gap-2 text-white font-medium text-sm">
-                    <MapPin className="w-4 h-4 text-sky-300" />
+                    <MapPin className="w-4 h-4 text-blue-300" />
                     <span>Harare, Zimbabwe</span>
                   </div>
-                  <div className="flex items-center gap-2 text-slate-300 text-xs">
-                    <Clock className="w-3.5 h-3.5 text-slate-400" />
+                  <div className="flex items-center gap-2 text-indigo-100/75 text-xs">
+                    <Clock className="w-3.5 h-3.5 text-indigo-200/70" />
                     <span>Central Africa Time (CAT · UTC+2)</span>
                   </div>
                 </div>
@@ -118,7 +118,7 @@ export const ContactPage: React.FC = () => {
 
             <div className="liquid-glass-subtle rounded-2xl p-5 space-y-1.5">
               <div className="text-sm font-semibold text-white">What helps most in a first note</div>
-              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              <p className="text-xs sm:text-sm text-indigo-100/75 leading-relaxed">
                 Clear context and direct questions — no formal corporate jargon needed. Usually reply within 24–48 hours.
               </p>
             </div>
@@ -128,11 +128,11 @@ export const ContactPage: React.FC = () => {
           <div className="lg:col-span-7 liquid-glass-card rounded-3xl p-7 sm:p-9">
             {submitted ? (
               <div className="py-12 text-center space-y-4">
-                <CheckCircle2 className="w-11 h-11 text-sky-300 mx-auto" />
+                <CheckCircle2 className="w-11 h-11 text-blue-300 mx-auto" />
                 <h3 className="font-display text-2xl font-bold text-white">Message Dispatched</h3>
-                <p className="text-sm text-slate-300 max-w-md mx-auto leading-relaxed">
+                <p className="text-sm text-indigo-100/75 max-w-md mx-auto leading-relaxed">
                   Thank you for reaching out, {formData.name}. Your note has been logged and will be reviewed for follow-up at{' '}
-                  <span className="text-white font-mono">{formData.email}</span>.
+                  <span className="text-white font-medium">{formData.email}</span>.
                 </p>
                 <div className="pt-2">
                   <button
@@ -147,7 +147,7 @@ export const ContactPage: React.FC = () => {
                         honeypot: '',
                       });
                     }}
-                    className="liquid-glass px-5 py-2.5 text-xs sm:text-sm font-medium text-white rounded-xl cursor-pointer"
+                    className="liquid-glass-chip px-5 py-2.5 text-xs sm:text-sm font-medium text-white rounded-xl cursor-pointer"
                   >
                     Send another note
                   </button>
@@ -157,13 +157,13 @@ export const ContactPage: React.FC = () => {
               <form onSubmit={handleSubmit} className="space-y-5">
                 <div className="space-y-1">
                   <h2 className="font-display text-xl font-bold text-white">Send a Direct Note</h2>
-                  <p className="text-sm text-slate-300">
+                  <p className="text-sm text-indigo-100/75">
                     All messages go directly to Tanaka without intermediary filters.
                   </p>
                 </div>
 
                 {error && (
-                  <div className="p-3 rounded-xl bg-red-500/15 border border-red-400/30 text-xs text-red-200 flex items-center gap-2">
+                  <div className="p-3 rounded-xl bg-rose-400/15 border border-red-400/35 text-xs text-rose-200 flex items-center gap-2">
                     <AlertCircle className="w-4 h-4 shrink-0" />
                     <span>{error}</span>
                   </div>
@@ -182,8 +182,8 @@ export const ContactPage: React.FC = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5">
-                    <label htmlFor="contact-name" className="text-xs font-medium text-slate-200">
-                      Your Name <span className="text-sky-300">*</span>
+                    <label htmlFor="contact-name" className="text-xs font-medium text-indigo-100/90">
+                      Your Name <span className="text-blue-300">*</span>
                     </label>
                     <input
                       id="contact-name"
@@ -192,13 +192,13 @@ export const ContactPage: React.FC = () => {
                       placeholder="Your full name"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="liquid-glass-input w-full px-4 py-3 text-sm rounded-xl text-white placeholder-slate-400 focus:outline-none"
+                      className="liquid-glass-input w-full px-4 py-3 text-sm rounded-xl text-white placeholder-indigo-200/50 focus:outline-none"
                     />
                   </div>
 
                   <div className="space-y-1.5">
-                    <label htmlFor="contact-email" className="text-xs font-medium text-slate-200">
-                      Email Address <span className="text-sky-300">*</span>
+                    <label htmlFor="contact-email" className="text-xs font-medium text-indigo-100/90">
+                      Email Address <span className="text-blue-300">*</span>
                     </label>
                     <input
                       id="contact-email"
@@ -207,13 +207,13 @@ export const ContactPage: React.FC = () => {
                       placeholder="name@domain.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="liquid-glass-input w-full px-4 py-3 text-sm rounded-xl text-white placeholder-slate-400 focus:outline-none font-mono"
+                      className="liquid-glass-input w-full px-4 py-3 text-sm rounded-xl text-white placeholder-indigo-200/50 focus:outline-none"
                     />
                   </div>
                 </div>
 
                 <div className="space-y-1.5">
-                  <label htmlFor="contact-subject" className="text-xs font-medium text-slate-200">
+                  <label htmlFor="contact-subject" className="text-xs font-medium text-indigo-100/90">
                     Topic
                   </label>
                   <select
@@ -222,17 +222,17 @@ export const ContactPage: React.FC = () => {
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                     className="liquid-glass-input w-full px-4 py-3 text-sm rounded-xl text-white focus:outline-none"
                   >
-                    <option value="LINKUP Feedback & Collaboration" className="bg-[#0B1528]">LINKUP Feedback &amp; Collaboration</option>
-                    <option value="Technical Discussion & Software Architecture" className="bg-[#0B1528]">Technical Discussion &amp; Software Architecture</option>
-                    <option value="Speaking & Seminar Invitation" className="bg-[#0B1528]">Speaking &amp; Seminar Invitation</option>
-                    <option value="Investment / Advisory Discussion" className="bg-[#0B1528]">Investment / Advisory Discussion</option>
-                    <option value="General Conversation" className="bg-[#0B1528]">General Conversation</option>
+                    <option value="LINKUP Feedback & Collaboration">LINKUP Feedback &amp; Collaboration</option>
+                    <option value="Technical Discussion & Software Architecture">Technical Discussion &amp; Software Architecture</option>
+                    <option value="Speaking & Seminar Invitation">Speaking &amp; Seminar Invitation</option>
+                    <option value="Investment / Advisory Discussion">Investment / Advisory Discussion</option>
+                    <option value="General Conversation">General Conversation</option>
                   </select>
                 </div>
 
                 <div className="space-y-1.5">
-                  <label htmlFor="contact-message" className="text-xs font-medium text-slate-200">
-                    Message <span className="text-sky-300">*</span>
+                  <label htmlFor="contact-message" className="text-xs font-medium text-indigo-100/90">
+                    Message <span className="text-blue-300">*</span>
                   </label>
                   <textarea
                     id="contact-message"
@@ -241,12 +241,12 @@ export const ContactPage: React.FC = () => {
                     placeholder="Share what you are building, ideas for LINKUP, or what sparked your message..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="liquid-glass-input w-full px-4 py-3 text-sm rounded-xl text-white placeholder-slate-400 focus:outline-none resize-none leading-relaxed"
+                    className="liquid-glass-input w-full px-4 py-3 text-sm rounded-xl text-white placeholder-indigo-200/50 focus:outline-none resize-none leading-relaxed"
                   />
                 </div>
 
                 <div className="flex items-center justify-between pt-2">
-                  <span className="text-xs text-slate-400">Direct delivery · Protected form</span>
+                  <span className="text-xs text-indigo-200/70">Direct delivery · Protected form</span>
                   <button
                     type="submit"
                     disabled={loading}

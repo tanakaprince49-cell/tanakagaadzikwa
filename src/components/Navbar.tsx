@@ -68,7 +68,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onOpenSearchSimulat
             href="/"
             onClick={handleBrandTap}
             onDoubleClick={onOpenSearchSimulator}
-            className="font-display text-sm sm:text-base font-semibold tracking-tight text-white hover:text-sky-200 transition-colors whitespace-nowrap shrink-0"
+            className="font-display text-sm sm:text-base font-semibold tracking-tight text-white hover:text-blue-200 transition-colors whitespace-nowrap shrink-0"
           >
             Tanaka Gaadzikwa
           </a>
@@ -85,8 +85,8 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onOpenSearchSimulat
                   href={item.href}
                   className={`text-sm font-medium whitespace-nowrap shrink-0 transition-colors py-1 border-b ${
                     isActive
-                      ? 'text-sky-200 border-sky-300/80'
-                      : 'text-slate-300 border-transparent hover:text-white hover:border-sky-300/40'
+                      ? 'text-white border-blue-300'
+                      : 'text-indigo-100/80 border-transparent hover:text-white hover:border-blue-300/60'
                   }`}
                 >
                   {item.label}
@@ -108,7 +108,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onOpenSearchSimulat
             <button
               type="button"
               onClick={() => setMobileOpen((prev) => !prev)}
-              className="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl bg-sky-200/[0.08] hover:bg-sky-200/[0.16] border border-sky-200/20 text-slate-100 transition-colors cursor-pointer"
+              className="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl liquid-glass-chip text-white transition-colors cursor-pointer"
               aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
               aria-expanded={mobileOpen}
             >
@@ -125,7 +125,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onOpenSearchSimulat
             <a
               href="/"
               className={`px-4 py-3 rounded-xl text-sm font-medium transition-colors ${
-                currentPath === '/' ? 'bg-sky-300/15 text-sky-200' : 'text-slate-200 hover:bg-sky-200/10'
+                currentPath === '/' ? 'bg-white/15 text-white' : 'text-indigo-100/85 hover:bg-white/10 hover:text-white'
               }`}
             >
               Home
@@ -139,7 +139,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onOpenSearchSimulat
                   key={item.href}
                   href={item.href}
                   className={`px-4 py-3 rounded-xl text-sm font-medium transition-colors ${
-                    isActive ? 'bg-sky-300/15 text-sky-200' : 'text-slate-200 hover:bg-sky-200/10'
+                    isActive ? 'bg-white/15 text-white' : 'text-indigo-100/85 hover:bg-white/10 hover:text-white'
                   }`}
                 >
                   {item.label}
@@ -149,12 +149,12 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onOpenSearchSimulat
             <a
               href="/now"
               className={`px-4 py-3 rounded-xl text-sm font-medium transition-colors ${
-                currentPath === '/now' ? 'bg-sky-300/15 text-sky-200' : 'text-slate-200 hover:bg-sky-200/10'
+                currentPath === '/now' ? 'bg-white/15 text-white' : 'text-indigo-100/85 hover:bg-white/10 hover:text-white'
               }`}
             >
               Now
             </a>
-            <div className="pt-2 mt-1 border-t border-sky-200/15">
+            <div className="pt-2 mt-1 border-t border-white/15">
               <a
                 href="/contact"
                 className="w-full py-3 px-4 rounded-xl liquid-glass-button text-sm flex items-center justify-center gap-2"

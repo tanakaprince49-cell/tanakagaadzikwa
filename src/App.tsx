@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
+import { CoolWindBackground } from './components/CoolWindBackground';
 import { GoogleSearchSimulator } from './components/GoogleSearchSimulator';
 import { HomePage } from './pages/HomePage';
 import { BlogsPage } from './pages/BlogsPage';
@@ -84,24 +85,29 @@ export default function App() {
   const isTermsRoute = currentPath === '/terms';
   // Unlisted press/photo library. Not linked in any navigation - see PressKitPage.
   const isPressRoute = currentPath === '/press';
+  const isHomeRoute =
+    !isBlogsRoute &&
+    !isAboutRoute &&
+    !isLinkupRoute &&
+    !isLinkyAiRoute &&
+    !isProjectsRoute &&
+    !isNowRoute &&
+    !isContactRoute &&
+    !isPrivacyRoute &&
+    !isTermsRoute &&
+    !isPressRoute;
 
   return (
     <div
-      className={`min-h-screen flex flex-col font-sans selection:bg-sky-300/30 selection:text-white relative ${
-        isBlogsRoute ? 'bg-white text-zinc-900' : 'soft-blue-canvas text-slate-100'
+      className={`min-h-screen flex flex-col font-sans selection:bg-blue-500/40 selection:text-white relative ${
+        isBlogsRoute ? 'bg-white text-zinc-900' : 'soft-blue-canvas text-white'
       }`}
     >
-      {/* Subtle Atmospheric Light Orbs behind Liquid Glass (non-blogs routes) */}
-      {!isBlogsRoute && (
-        <div className="pointer-events-none fixed inset-0 overflow-hidden z-0" aria-hidden="true">
-          <div className="absolute -top-36 left-1/4 w-[520px] h-[520px] rounded-full bg-sky-300/[0.09] blur-[120px]" />
-          <div className="absolute top-1/3 -right-24 w-[440px] h-[440px] rounded-full bg-blue-400/[0.08] blur-[120px]" />
-          <div className="absolute bottom-0 left-1/3 w-[480px] h-[480px] rounded-full bg-sky-200/[0.05] blur-[130px]" />
-        </div>
-      )}
+      {/* Cool Soft-Blue Whooshing Wind refracting behind White Frosted Glass */}
+      {!isBlogsRoute && <CoolWindBackground />}
 
-      {/* Persistent 3-Zone Liquid Glass Navigation Bar (hidden on dedicated Blogs editorial reader) */}
-      {!isBlogsRoute && (
+      {/* Persistent 3-Zone Liquid Glass Navigation Bar (hidden on home so Hero's own top bar stays unmoved, and hidden on Blogs reader) */}
+      {!isBlogsRoute && !isHomeRoute && (
         <Navbar
           currentPath={currentPath}
           onOpenSearchSimulator={() => setIsSearchSimulatorOpen(true)}
