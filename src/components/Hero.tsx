@@ -128,14 +128,14 @@ export const Hero: React.FC<HeroProps> = ({
         </button>
       </div>
 
-      {/* Main Hero Grid: Unobstructed Title + Actions on Left, Full-Face Vertical Portrait on Right */}
-      <div className="relative z-10 pt-6 sm:pt-7 grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-10 items-center">
+      {/* Main Hero Grid: Title + Actions on Left, Large Wide Portrait on Right */}
+      <div className="relative z-10 pt-5 sm:pt-6 grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8 items-center">
         {/* Left: Headline & Controls */}
-        <div className="md:col-span-7 flex flex-col items-center md:items-start text-center md:text-left gap-4 sm:gap-5">
+        <div className="md:col-span-6 flex flex-col items-center md:items-start text-center md:text-left gap-4 sm:gap-5">
           <h1
             onClick={handleTap}
             onDoubleClick={handleSecretTrigger}
-            className="text-3xl sm:text-5xl lg:text-6xl tracking-[0.08em] font-bold uppercase text-white drop-shadow-[0_6px_24px_rgba(5,3,54,0.45)] leading-[1.08] select-none cursor-pointer"
+            className="text-3xl sm:text-5xl lg:text-[3.35rem] tracking-[0.07em] font-bold uppercase text-white drop-shadow-[0_6px_24px_rgba(5,3,54,0.45)] leading-[1.08] select-none cursor-pointer"
             style={{ fontFamily: "'Cinzel', Georgia, serif", textWrap: 'balance' }}
             title="Tanaka Gaadzikwa — Zimbabwean Entrepreneur and Businessman, Founder & CEO of LINKUP"
           >
@@ -145,7 +145,7 @@ export const Hero: React.FC<HeroProps> = ({
             </span>
           </h1>
 
-          <p className="text-sm sm:text-base text-indigo-100/90 max-w-xl leading-relaxed">
+          <p className="text-sm sm:text-base text-indigo-100/90 max-w-lg leading-relaxed">
             Zimbabwean Entrepreneur and Businessman · Founder &amp; CEO of LINKUP · Harare, Zimbabwe
           </p>
 
@@ -170,15 +170,15 @@ export const Hero: React.FC<HeroProps> = ({
           </div>
         </div>
 
-        {/* Right: Portrait Image Frame — Vertical Aspect, No Text Overlay, Face Centered */}
-        <div className="md:col-span-5 flex justify-center md:justify-end">
-          <div className="relative w-[220px] sm:w-[250px] lg:w-[270px] h-[290px] sm:h-[330px] lg:h-[350px] rounded-2xl overflow-hidden border border-blue-200/25 bg-[#050336] shadow-[0_20px_50px_-14px_rgba(2,1,24,0.85)]">
+        {/* Right: Wide & Large Portrait Frame — No Text Overlay, Face Centered */}
+        <div className="md:col-span-6 w-full">
+          <div className="relative w-full h-[360px] sm:h-[410px] lg:h-[450px] rounded-2xl overflow-hidden border border-blue-200/25 bg-[#050336] shadow-[0_20px_50px_-14px_rgba(2,1,24,0.85)]">
             <img
               src={portraitUrl}
               alt="Tanaka Gaadzikwa"
               referrerPolicy="no-referrer"
               onLoad={() => setImageLoaded(true)}
-              className={`w-full h-full object-cover object-[center_45%] brightness-[1.03] contrast-[1.03] transition-opacity duration-700 ${
+              className={`w-full h-full object-cover object-center brightness-[1.03] contrast-[1.03] transition-opacity duration-700 ${
                 imageLoaded ? 'opacity-100' : 'opacity-0'
               }`}
             />
